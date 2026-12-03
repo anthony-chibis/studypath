@@ -1,0 +1,156 @@
+{
+ "version": "0.1.101",
+ "build": "e796141c5c",
+ "notes": {
+  "en": "**What's new**\n- Theory courses: terms with a blank are typed on the phone's own keyboard, and the whole sentence with an explanation follows every answer.",
+  "ru": "**Что нового**\n- Теоретические курсы: термины в пропуск вводятся с обычной клавиатуры телефона, после каждого ответа — предложение целиком и объяснение.",
+  "ko": "**새로운 내용**\n- 이론 코스: 빈칸의 용어는 휴대폰 기본 키보드로 입력하고, 답할 때마다 전체 문장과 설명이 나와요."
+ },
+ "log": [
+  {
+   "date": "2026-12-03T14:30:00Z",
+   "en": [
+    "Theory courses: terms with a blank are typed on the phone's own keyboard, and the whole sentence with an explanation follows every answer."
+   ],
+   "ru": [
+    "Теоретические курсы: термины в пропуск вводятся с обычной клавиатуры телефона, после каждого ответа — предложение целиком и объяснение."
+   ],
+   "ko": [
+    "이론 코스: 빈칸의 용어는 휴대폰 기본 키보드로 입력하고, 답할 때마다 전체 문장과 설명이 나와요."
+   ]
+  },
+  {
+   "date": "2026-12-03T12:00:00Z",
+   "en": [
+    "Imported course files can now be theory courses (maths, economics and the like): numeric answers, problem statements with tables, and a full worked solution after every answer."
+   ],
+   "ru": [
+    "Курс из файла теперь может быть теоретическим (математика, экономика и т. п.): числовые ответы, условия задач с таблицами и полное решение после каждого ответа."
+   ],
+   "ko": [
+    "파일로 가져오는 코스를 이론 과목(수학, 경제 등)으로 만들 수 있어요: 숫자 답 입력, 표가 있는 문제, 답할 때마다 나오는 전체 풀이."
+   ]
+  },
+  {
+   "date": "2026-12-01T14:00:00Z",
+   "en": [
+    "Corrections in grammar notes and texts in all textbooks, real public-domain literature in Korean 6A and English B2–C2, a dark theme, better contrast and layout on small screens."
+   ],
+   "ru": [
+    "Исправления в грамматике и текстах всех учебников, настоящая литература из общественного достояния в корейском 6A и английском B2–C2, тёмная тема, лучше контраст и вёрстка на маленьких экранах."
+   ],
+   "ko": [
+    "모든 교재의 문법 설명·본문 수정, 한국어 6A와 영어 B2–C2에 실제 고전 문학 발췌, 어두운 테마, 작은 화면 배치와 대비 개선."
+   ]
+  },
+  {
+   "date": "2026-12-01T09:00:00Z",
+   "en": [
+    "Updated textbooks: Korean 5B and 6A — the literature units now read classic public-domain Korean texts instead of made-up ones."
+   ],
+   "ru": [
+    "Обновлены учебники: корейский 5B и 6A — в главах о литературе теперь классические корейские тексты из общественного достояния вместо придуманных."
+   ],
+   "ko": [
+    "교재 업데이트: 한국어 5B·6A — 문학 단원에서 창작 글 대신 저작권이 만료된 한국 고전 작품을 읽습니다."
+   ]
+  },
+  {
+   "date": "2026-12-02T06:00:00Z",
+   "en": [
+    "New textbook: Korean 6B (SNU Korean 6B companion), all 16 units and the final test."
+   ],
+   "ru": [
+    "Новый учебник: корейский 6B (к учебнику SNU Korean 6B), все 16 глав и итоговый тест."
+   ],
+   "ko": [
+    "새 교재: 한국어 6B(서울대 한국어 6B 보조 교재) 1~16과 전체와 종합 평가."
+   ]
+  },
+  {
+   "date": "2026-12-01T22:00:00Z",
+   "en": [
+    "New textbook: Korean 6A (SNU Korean 6A companion), all 14 units and the final test."
+   ],
+   "ru": [
+    "Новый учебник: корейский 6A (к учебнику SNU Korean 6A), все 14 глав и итоговый тест."
+   ],
+   "ko": [
+    "새 교재: 한국어 6A(서울대 한국어 6A 보조 교재) 1~14과 전체와 종합 평가."
+   ]
+  },
+  {
+   "date": "2026-12-01T18:00:00Z",
+   "en": [
+    "Updated textbook: Korean 5A — units 12–15 and the final test. New textbook: Korean 5B (SNU Korean 5B companion), all 17 units and the final test."
+   ],
+   "ru": [
+    "Обновлён учебник: корейский 5A — главы 12–15 и итоговый тест. Новый учебник: корейский 5B (к учебнику SNU Korean 5B), все 17 глав и итоговый тест."
+   ],
+   "ko": [
+    "교재 업데이트: 한국어 5A — 12~15과와 종합 평가. 새 교재: 한국어 5B(서울대 한국어 5B 보조 교재) 1~17과 전체와 종합 평가."
+   ]
+  },
+  {
+   "date": "2026-12-01T12:00:00Z",
+   "en": [
+    "New textbook: Korean 5A (SNU Korean 5A companion), units 1–11."
+   ],
+   "ru": [
+    "Новый учебник: корейский 5A (к учебнику SNU Korean 5A), главы 1–11."
+   ],
+   "ko": [
+    "새 교재: 한국어 5A(서울대 한국어 5A 보조 교재) 1~11과."
+   ]
+  },
+  {
+   "date": "2026-11-30T11:20:00Z",
+   "en": [
+    "Updated textbooks: English B2, C1 and C2 — a practice lesson in every unit, with vocabulary drills and review of the two previous units."
+   ],
+   "ru": [
+    "Обновлены учебники: английский B2, C1 и C2 — в каждой главе урок-практикум с тренировкой лексики и повторением двух предыдущих глав."
+   ],
+   "ko": [
+    "교재 업데이트: 영어 B2·C1·C2 — 모든 과에 어휘 연습과 앞의 두 과 복습이 있는 연습 수업 추가."
+   ]
+  },
+  {
+   "date": "2026-11-30T23:00:00Z",
+   "en": [
+    "New textbook: English step by step 6 (C2), all ten units and the final test."
+   ],
+   "ru": [
+    "Новый учебник: английский шаг за шагом 6 (C2), все десять глав и итоговый тест."
+   ],
+   "ko": [
+    "새 교재: 영어 6단계 (C2), 10과 전체와 최종 테스트."
+   ]
+  },
+  {
+   "date": "2026-11-30T20:00:00Z",
+   "en": [
+    "New textbook: English step by step 5 (C1), all ten units and the final test."
+   ],
+   "ru": [
+    "Новый учебник: английский шаг за шагом 5 (C1), все десять глав и итоговый тест."
+   ],
+   "ko": [
+    "새 교재: 영어 5단계 (C1), 10과 전체와 최종 테스트."
+   ]
+  },
+  {
+   "date": "2026-11-30T14:00:00Z",
+   "en": [
+    "New textbook: English step by step 4 (B2), all ten units and the final test."
+   ],
+   "ru": [
+    "Новый учебник: английский шаг за шагом 4 (B2), все десять глав и итоговый тест."
+   ],
+   "ko": [
+    "새 교재: 영어 4단계 (B2), 10과 전체와 최종 테스트."
+   ]
+  }
+ ],
+ "apk": "https://anthony-chibis.github.io/studypath/StudyPath.apk"
+}
