@@ -1,0 +1,183 @@
+{
+ "version": "1.14.2",
+ "build": "81dec62e10",
+ "notes": {
+  "en": "**What's new**\n- Theory courses: level 3 no longer mentions homework",
+  "ru": "**Что нового**\n- Теоретические курсы: в описании уровня 3 больше нет упоминания домашних работ",
+  "ko": "**새로운 내용**\n- 이론 코스: 레벨 3 설명에서 과제 언급을 뺐어요"
+ },
+ "log": [
+  {
+   "version": "1.14.2",
+   "date": "2026-12-10",
+   "en": [
+    "Theory courses: level 3 no longer mentions homework"
+   ],
+   "ru": [
+    "Теоретические курсы: в описании уровня 3 больше нет упоминания домашних работ"
+   ],
+   "ko": [
+    "이론 코스: 레벨 3 설명에서 과제 언급을 뺐어요"
+   ]
+  },
+  {
+   "version": "1.14.1",
+   "date": "2026-12-10",
+   "en": [
+    "The coin icon now shows on computers (it was an empty square on Windows)"
+   ],
+   "ru": [
+    "Монетка теперь видна и на компьютере (в Windows был пустой квадратик)"
+   ],
+   "ko": [
+    "컴퓨터에서도 코인 아이콘이 보여요 (Windows에서 빈 네모로 보이던 문제)"
+   ]
+  },
+  {
+   "version": "1.14.0",
+   "date": "2026-12-10T09:50:00Z",
+   "en": [
+    "Signing out now clears the device: progress, settings and courses stay in the account and come back when you sign in again.",
+    "In theory courses, tap an underlined term to see its translation and meaning; theory text can now be selected and copied."
+   ],
+   "ru": [
+    "Выход из аккаунта теперь очищает устройство: прогресс, настройки и курсы остаются в аккаунте и возвращаются, когда вы снова входите.",
+    "В теоретических курсах можно нажать на подчёркнутый термин и увидеть перевод и пояснение; текст теории теперь можно выделять и копировать."
+   ],
+   "ko": [
+    "로그아웃하면 이제 기기가 초기화돼요. 진행 상황, 설정, 코스는 계정에 남아 있다가 다시 로그인하면 돌아와요.",
+    "이론 코스에서 밑줄 친 용어를 누르면 번역과 뜻이 보여요. 이론 텍스트도 이제 선택하고 복사할 수 있어요."
+   ]
+  },
+  {
+   "version": "1.13.0",
+   "date": "2026-12-10T09:20:00Z",
+   "en": [
+    "New: a whole-course review at the end of every course — a fresh mixed set each time. When the course is completed, it also appears at the top.",
+    "In theory courses, tap an underlined abbreviation to see what it stands for.",
+    "After a lesson the list opens where that lesson is; a failed unit test says how many mistakes there were; the theory can be peeked at during a unit test."
+   ],
+   "ru": [
+    "Новое: в конце каждого курса — повторение всего курса, каждый раз новый набор заданий. Когда курс пройден, это повторение появляется и наверху.",
+    "В теоретических курсах можно нажать на подчёркнутое сокращение и увидеть расшифровку.",
+    "После урока список открывается там, где этот урок; если контрольная не засчитана, видно, сколько было ошибок; во время контрольной можно подсмотреть теорию."
+   ],
+   "ko": [
+    "새 기능: 모든 코스 끝에 전체 코스 복습이 생겼어요 — 매번 새로운 문제 세트예요. 코스를 다 끝내면 맨 위에도 나타나요.",
+    "이론 코스에서 밑줄 친 약어를 누르면 뜻이 보여요.",
+    "레슨을 끝내면 그 레슨 위치로 돌아가요. 단원 평가에 실패하면 실수 개수를 알려 주고, 단원 평가 중에도 이론을 살짝 볼 수 있어요."
+   ]
+  },
+  {
+   "version": "1.12.0",
+   "date": "2026-12-10T08:30:00Z",
+   "en": [
+    "You can create an account on the first screen without choosing a textbook — handy if someone is going to share a course with you.",
+    "With hearts on, mistakes now cost hearts in every course, not only in language textbooks. You can turn hearts off in Profile."
+   ],
+   "ru": [
+    "Аккаунт можно создать прямо на первом экране, не выбирая учебник — удобно, если с вами собираются поделиться курсом.",
+    "Если сердечки включены, ошибки теперь отнимают их в любом курсе, а не только в языковых учебниках. Выключить сердечки можно в «Профиле»."
+   ],
+   "ko": [
+    "첫 화면에서 교재를 고르지 않고도 계정을 만들 수 있어요 — 누군가 코스를 공유해 줄 때 편리해요.",
+    "하트를 켜 두면 이제 언어 교재뿐 아니라 모든 코스에서 실수하면 하트가 줄어요. 하트는 프로필에서 끌 수 있어요."
+   ]
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-12-10T16:00:00Z",
+   "en": [
+    "Fixed: the app icon now shows in the browser tab."
+   ],
+   "ru": [
+    "Исправлено: во вкладке браузера теперь видна иконка приложения."
+   ],
+   "ko": [
+    "수정: 브라우저 탭에 앱 아이콘이 표시됩니다."
+   ]
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-12-10T07:00:00Z",
+   "en": [
+    "Fixed: private courses did not arrive on other devices, and the log-in form showed “null”."
+   ],
+   "ru": [
+    "Исправлено: личные курсы не приходили на другие устройства, а в форме входа было написано «null»."
+   ],
+   "ko": [
+    "수정: 개인 코스가 다른 기기에 오지 않던 문제와 로그인 화면의 “null” 표시."
+   ]
+  },
+  {
+   "version": "1.11.0",
+   "date": "2026-12-10T08:00:00Z",
+   "en": [
+    "The textbook list is folded by subject.",
+    "“I don't know my level” now works for English too."
+   ],
+   "ru": [
+    "Список учебников свёрнут по предметам.",
+    "«Не знаю свой уровень» теперь работает и для английского."
+   ],
+   "ko": [
+    "교재 목록이 과목별로 접혀 있어요.",
+    "‘내 레벨을 모르겠어요’가 이제 영어에서도 돼요."
+   ]
+  },
+  {
+   "version": "1.10.0",
+   "date": "2026-12-10T06:30:00Z",
+   "en": [
+    "Share your own courses: in Profile → Account, tick which of your imported courses each person gets. They appear in their app by themselves, and newer versions follow."
+   ],
+   "ru": [
+    "Делитесь своими курсами: в Профиле → Аккаунт отметьте, какие из ваших импортированных курсов получит каждый человек. Курсы появятся у него сами, новые версии тоже."
+   ],
+   "ko": [
+    "내 코스 공유: 프로필 → 계정에서 가져온 코스 중 각 사람이 받을 코스를 체크하세요. 자동으로 그 사람의 앱에 나타나고 새 버전도 전달돼요."
+   ]
+  },
+  {
+   "version": "1.9.3",
+   "date": "2026-12-09T14:20:00Z",
+   "en": [
+    "Reminders: the time setting now works — pick the hour and minutes from two lists."
+   ],
+   "ru": [
+    "Напоминания: настройка времени теперь работает — час и минуты выбираются из двух списков."
+   ],
+   "ko": [
+    "알림: 시간 설정이 이제 작동해요. 시와 분을 목록에서 고르세요."
+   ]
+  },
+  {
+   "version": "1.9.2",
+   "date": "2026-12-09T12:00:00Z",
+   "en": [
+    "“Delete my online data”: an optional tick to erase progress on all your devices too, and an “Are you sure?” step."
+   ],
+   "ru": [
+    "«Удалить мои данные онлайн»: необязательная галочка, чтобы стереть прогресс и на всех устройствах, и шаг «Вы уверены?»."
+   ],
+   "ko": [
+    "‘온라인 데이터 삭제’: 모든 기기의 진행 상황까지 지우는 선택 항목과 ‘정말 삭제할까요?’ 확인 단계."
+   ]
+  },
+  {
+   "version": "1.9.1",
+   "date": "2026-12-09T11:00:00Z",
+   "en": [
+    "“Delete my online data” now signs out your other devices too, so they cannot put the data back."
+   ],
+   "ru": [
+    "«Удалить мои данные онлайн» теперь выводит из аккаунта и другие устройства, чтобы они не вернули данные обратно."
+   ],
+   "ko": [
+    "‘온라인 데이터 삭제’를 하면 다른 기기도 로그아웃되어 데이터가 다시 올라가지 않아요."
+   ]
+  }
+ ],
+ "apk": "https://anthony-chibis.github.io/studypath/StudyPath.apk"
+}

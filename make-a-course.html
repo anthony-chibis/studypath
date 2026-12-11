@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Make your own course · StudyPath</title><link rel="icon" type="image/png" href="icon.png">
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:20px;color:#1c2033;background:#f4f5fa}h1{font-size:26px}h2{font-size:19px;margin-top:28px}pre{background:#fff;border:1px solid #e4e6ef;border-radius:12px;padding:14px;overflow-x:auto;white-space:pre-wrap;font-size:13.5px}code{background:#ecebff;border-radius:5px;padding:1px 5px}a{color:#4446b0}li{margin:4px 0}.row{margin:2px 0}</style></head><body><h1>Make your own StudyPath course</h1>
+<p>A course is one <code>.json</code> file. You can write it by hand, but the easy way is to ask an AI assistant (Claude, ChatGPT, Gemini…) to make it from your notes, slides or a textbook chapter, and then import it: <b>Profile → Courses → Import course file</b>.</p>
+<h2>1. Give the AI these three things</h2>
+<ol>
+<li>Your material (lecture notes, slides, a list of words, past exam questions).</li>
+<li>The format description: <a href="docs/COURSE_FORMAT.md">COURSE_FORMAT.md</a></li>
+<li>A small working example: <a href="docs/sample-course.json">sample-course.json</a></li>
+</ol>
+<h2>2. Use this prompt</h2>
+<pre>Make a StudyPath course file from my material.
+
+Follow the attached format description (COURSE_FORMAT.md) exactly, and use sample-course.json as the
+model for the structure. Output one JSON file and nothing else.
+
+Requirements:
+- "kind": "course"; a unique "id" in lower case with hyphens (for example "biology-101-cells").
+- For a subject that is not a language, set "subject": "theory" and "lang": "en-US".
+- Split the material into units (topics) and lessons (10–20 tasks each).
+- Every lesson has a short theory note ("grammar": title, points with "h" and "text", optional "table").
+- Every task has "minLevel" and "maxLevel" (1 = recognise, 2 = recall, 3 = exam style) and an "explain"
+  text that says why the answer is right.
+- Task types to use: "choice" (first check that "answer" is the index of the right option), "match",
+  "fill" (one ___ in "text", with "answer" and "alts"), "num" for numbers, "write" with a "sample" answer.
+- Take facts only from my material. If something is unclear, ask me instead of guessing.
+
+My material:
+&lt;paste it here or attach the files></pre>
+<h2>3. Import and check</h2>
+<ul>
+<li>Save the answer as a file ending in <code>.json</code> and import it in the app.</li>
+<li>If the app says the file is not a course, send the error text back to the AI and ask it to fix the file.</li>
+<li>Do one lesson yourself. Wrong keys and odd questions are easiest to spot while answering; tell the AI what to correct and import the new file — a file with the same <code>id</code> replaces the old one and keeps your progress.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+<li><b>Languages</b>: for a language course leave out <code>"subject"</code> and set <code>"lang"</code> to the language being learned (<code>ko-KR</code>, <code>en-US</code>, <code>nl-NL</code>…); words go to each unit's <code>vocab</code> and the app builds listening and typing tasks from them.</li>
+<li><b>Keep the <code>id</code></b> the same in every later version of your course, or the progress starts again.</li>
+<li><b>Check the content.</b> An AI can state wrong facts with confidence; the course is only as good as the material you gave it and the check you did.</li>
+<li><b>Other people's material</b> (a textbook, a professor's slides) is fine for your own study, but do not publish a course made from it without permission.</li>
+</ul><p><a href="./">← StudyPath</a></p></body></html>
