@@ -1,0 +1,210 @@
+{
+ "version": "1.16.0",
+ "build": "bf17d3494a",
+ "notes": {
+  "en": "**What's new**\n- Lessons: the ↶ button shows the tasks you have already answered, with the right answer and the explanation; after a lesson — “Review of the lesson”, mistakes first\n- “Put in order” tasks: a wrong order is shown as two lists with arrows — yours and the right one\n- Indices are written small and lowered: c_H now looks like c with a small H\n- Problems can have pictures (for example, strategy triangles in Lemke–Howson)\n- Technical journal: more accurate device and timing records",
+  "ru": "**Что нового**\n- Уроки: кнопка ↶ показывает уже отвеченные задания с правильным ответом и объяснением; после урока — «Разбор урока», сначала ошибки\n- «Расставьте по порядку»: неверный порядок показывается двумя списками со стрелками — ваш и правильный\n- Индексы пишутся маленькими и внизу: c_H теперь выглядит как c с маленькой H\n- В задачах появились рисунки (например, треугольники стратегий в Lemke–Howson)\n- Технический журнал: точнее записываются устройство и время загрузки",
+  "ko": "**새로운 내용**\n- 레슨: ↶ 버튼으로 이미 푼 문제와 정답, 설명을 볼 수 있어요. 레슨이 끝나면 '레슨 복습'에서 틀린 문제부터 보여 줘요\n- '순서대로 놓기': 틀리면 내 순서와 정답 순서를 화살표 목록으로 보여 줘요\n- 아래 첨자가 작고 낮게 표시돼요: c_H가 c와 작은 H로 보여요\n- 문제에 그림이 들어갈 수 있어요 (예: Lemke–Howson의 전략 삼각형)\n- 기술 기록: 기기와 로딩 시간이 더 정확하게 기록돼요"
+ },
+ "log": [
+  {
+   "version": "1.16.0",
+   "date": "2026-12-16",
+   "en": [
+    "Lessons: the ↶ button shows the tasks you have already answered, with the right answer and the explanation; after a lesson — “Review of the lesson”, mistakes first",
+    "“Put in order” tasks: a wrong order is shown as two lists with arrows — yours and the right one",
+    "Indices are written small and lowered: c_H now looks like c with a small H",
+    "Problems can have pictures (for example, strategy triangles in Lemke–Howson)",
+    "Technical journal: more accurate device and timing records"
+   ],
+   "ru": [
+    "Уроки: кнопка ↶ показывает уже отвеченные задания с правильным ответом и объяснением; после урока — «Разбор урока», сначала ошибки",
+    "«Расставьте по порядку»: неверный порядок показывается двумя списками со стрелками — ваш и правильный",
+    "Индексы пишутся маленькими и внизу: c_H теперь выглядит как c с маленькой H",
+    "В задачах появились рисунки (например, треугольники стратегий в Lemke–Howson)",
+    "Технический журнал: точнее записываются устройство и время загрузки"
+   ],
+   "ko": [
+    "레슨: ↶ 버튼으로 이미 푼 문제와 정답, 설명을 볼 수 있어요. 레슨이 끝나면 '레슨 복습'에서 틀린 문제부터 보여 줘요",
+    "'순서대로 놓기': 틀리면 내 순서와 정답 순서를 화살표 목록으로 보여 줘요",
+    "아래 첨자가 작고 낮게 표시돼요: c_H가 c와 작은 H로 보여요",
+    "문제에 그림이 들어갈 수 있어요 (예: Lemke–Howson의 전략 삼각형)",
+    "기술 기록: 기기와 로딩 시간이 더 정확하게 기록돼요"
+   ]
+  },
+  {
+   "version": "1.15.0",
+   "date": "2026-12-15",
+   "en": [
+    "Tests no longer ask the same question twice, and an abbreviation next to the blank no longer gives the answer away",
+    "Theory: more terms can be tapped, and tables show their header row",
+    "On a computer, Enter checks a short answer",
+    "Feedback is sent faster, and you can attach the journal of your last actions",
+    "Technical journal (Profile): helps find bugs; it is sent to the developer only if you agree",
+    "Android: reminders have the app's own icon"
+   ],
+   "ru": [
+    "В тестах больше нет одинаковых вопросов подряд, а сокращение рядом с пропуском не подсказывает ответ",
+    "Теория: нажимается больше терминов, у таблиц видна строка заголовков",
+    "На компьютере короткий ответ проверяется по Enter",
+    "Отзыв отправляется быстрее, к нему можно приложить журнал последних действий",
+    "Технический журнал (Профиль): помогает находить ошибки, разработчику отправляется только с вашего согласия",
+    "Android: у напоминаний свой значок приложения"
+   ],
+   "ko": [
+    "테스트에서 같은 문제가 반복되지 않고, 빈칸 옆 약어가 정답을 알려주지 않아요",
+    "이론: 더 많은 용어를 누를 수 있고 표 머리글이 보여요",
+    "컴퓨터에서는 Enter로 짧은 답을 확인해요",
+    "의견이 더 빨리 전송되고, 최근 동작 기록을 첨부할 수 있어요",
+    "기술 기록(프로필): 오류 찾기에 도움이 되며 동의할 때만 개발자에게 보내져요",
+    "Android: 알림에 앱 아이콘이 표시돼요"
+   ]
+  },
+  {
+   "version": "1.14.2",
+   "date": "2026-12-10",
+   "en": [
+    "Theory courses: level 3 no longer mentions homework"
+   ],
+   "ru": [
+    "Теоретические курсы: в описании уровня 3 больше нет упоминания домашних работ"
+   ],
+   "ko": [
+    "이론 코스: 레벨 3 설명에서 과제 언급을 뺐어요"
+   ]
+  },
+  {
+   "version": "1.14.1",
+   "date": "2026-12-10",
+   "en": [
+    "The coin icon now shows on computers (it was an empty square on Windows)"
+   ],
+   "ru": [
+    "Монетка теперь видна и на компьютере (в Windows был пустой квадратик)"
+   ],
+   "ko": [
+    "컴퓨터에서도 코인 아이콘이 보여요 (Windows에서 빈 네모로 보이던 문제)"
+   ]
+  },
+  {
+   "version": "1.14.0",
+   "date": "2026-12-10T09:50:00Z",
+   "en": [
+    "Signing out now clears the device: progress, settings and courses stay in the account and come back when you sign in again.",
+    "In theory courses, tap an underlined term to see its translation and meaning; theory text can now be selected and copied."
+   ],
+   "ru": [
+    "Выход из аккаунта теперь очищает устройство: прогресс, настройки и курсы остаются в аккаунте и возвращаются, когда вы снова входите.",
+    "В теоретических курсах можно нажать на подчёркнутый термин и увидеть перевод и пояснение; текст теории теперь можно выделять и копировать."
+   ],
+   "ko": [
+    "로그아웃하면 이제 기기가 초기화돼요. 진행 상황, 설정, 코스는 계정에 남아 있다가 다시 로그인하면 돌아와요.",
+    "이론 코스에서 밑줄 친 용어를 누르면 번역과 뜻이 보여요. 이론 텍스트도 이제 선택하고 복사할 수 있어요."
+   ]
+  },
+  {
+   "version": "1.13.0",
+   "date": "2026-12-10T09:20:00Z",
+   "en": [
+    "New: a whole-course review at the end of every course — a fresh mixed set each time. When the course is completed, it also appears at the top.",
+    "In theory courses, tap an underlined abbreviation to see what it stands for.",
+    "After a lesson the list opens where that lesson is; a failed unit test says how many mistakes there were; the theory can be peeked at during a unit test."
+   ],
+   "ru": [
+    "Новое: в конце каждого курса — повторение всего курса, каждый раз новый набор заданий. Когда курс пройден, это повторение появляется и наверху.",
+    "В теоретических курсах можно нажать на подчёркнутое сокращение и увидеть расшифровку.",
+    "После урока список открывается там, где этот урок; если контрольная не засчитана, видно, сколько было ошибок; во время контрольной можно подсмотреть теорию."
+   ],
+   "ko": [
+    "새 기능: 모든 코스 끝에 전체 코스 복습이 생겼어요 — 매번 새로운 문제 세트예요. 코스를 다 끝내면 맨 위에도 나타나요.",
+    "이론 코스에서 밑줄 친 약어를 누르면 뜻이 보여요.",
+    "레슨을 끝내면 그 레슨 위치로 돌아가요. 단원 평가에 실패하면 실수 개수를 알려 주고, 단원 평가 중에도 이론을 살짝 볼 수 있어요."
+   ]
+  },
+  {
+   "version": "1.12.0",
+   "date": "2026-12-10T08:30:00Z",
+   "en": [
+    "You can create an account on the first screen without choosing a textbook — handy if someone is going to share a course with you.",
+    "With hearts on, mistakes now cost hearts in every course, not only in language textbooks. You can turn hearts off in Profile."
+   ],
+   "ru": [
+    "Аккаунт можно создать прямо на первом экране, не выбирая учебник — удобно, если с вами собираются поделиться курсом.",
+    "Если сердечки включены, ошибки теперь отнимают их в любом курсе, а не только в языковых учебниках. Выключить сердечки можно в «Профиле»."
+   ],
+   "ko": [
+    "첫 화면에서 교재를 고르지 않고도 계정을 만들 수 있어요 — 누군가 코스를 공유해 줄 때 편리해요.",
+    "하트를 켜 두면 이제 언어 교재뿐 아니라 모든 코스에서 실수하면 하트가 줄어요. 하트는 프로필에서 끌 수 있어요."
+   ]
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-12-10T16:00:00Z",
+   "en": [
+    "Fixed: the app icon now shows in the browser tab."
+   ],
+   "ru": [
+    "Исправлено: во вкладке браузера теперь видна иконка приложения."
+   ],
+   "ko": [
+    "수정: 브라우저 탭에 앱 아이콘이 표시됩니다."
+   ]
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-12-10T07:00:00Z",
+   "en": [
+    "Fixed: private courses did not arrive on other devices, and the log-in form showed “null”."
+   ],
+   "ru": [
+    "Исправлено: личные курсы не приходили на другие устройства, а в форме входа было написано «null»."
+   ],
+   "ko": [
+    "수정: 개인 코스가 다른 기기에 오지 않던 문제와 로그인 화면의 “null” 표시."
+   ]
+  },
+  {
+   "version": "1.11.0",
+   "date": "2026-12-10T08:00:00Z",
+   "en": [
+    "The textbook list is folded by subject.",
+    "“I don't know my level” now works for English too."
+   ],
+   "ru": [
+    "Список учебников свёрнут по предметам.",
+    "«Не знаю свой уровень» теперь работает и для английского."
+   ],
+   "ko": [
+    "교재 목록이 과목별로 접혀 있어요.",
+    "‘내 레벨을 모르겠어요’가 이제 영어에서도 돼요."
+   ]
+  },
+  {
+   "version": "1.10.0",
+   "date": "2026-12-10T06:30:00Z",
+   "en": [
+    "Share your own courses: in Profile → Account, tick which of your imported courses each person gets. They appear in their app by themselves, and newer versions follow."
+   ],
+   "ru": [
+    "Делитесь своими курсами: в Профиле → Аккаунт отметьте, какие из ваших импортированных курсов получит каждый человек. Курсы появятся у него сами, новые версии тоже."
+   ],
+   "ko": [
+    "내 코스 공유: 프로필 → 계정에서 가져온 코스 중 각 사람이 받을 코스를 체크하세요. 자동으로 그 사람의 앱에 나타나고 새 버전도 전달돼요."
+   ]
+  },
+  {
+   "version": "1.9.3",
+   "date": "2026-12-09T14:20:00Z",
+   "en": [
+    "Reminders: the time setting now works — pick the hour and minutes from two lists."
+   ],
+   "ru": [
+    "Напоминания: настройка времени теперь работает — час и минуты выбираются из двух списков."
+   ],
+   "ko": [
+    "알림: 시간 설정이 이제 작동해요. 시와 분을 목록에서 고르세요."
+   ]
+  }
+ ],
+ "apk": "https://anthony-chibis.github.io/studypath/StudyPath.apk"
+}
