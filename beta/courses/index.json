@@ -355,21 +355,21 @@
    "next": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 581547,
-   "rev": "ad182f43606e",
+   "size": 582350,
+   "rev": "9f14773f9f1b",
    "core": "snu-korean-1a.core.json",
-   "coreSize": 228022,
+   "coreSize": 228059,
    "langs": {
     "en": {
-     "size": 94089,
+     "size": 94390,
      "full": true
     },
     "ru": {
-     "size": 158713,
+     "size": 159177,
      "full": true
     },
     "ko": {
-     "size": 95366,
+     "size": 95417,
      "full": false
     }
    }
@@ -1058,6 +1058,58 @@
     },
     "ko": {
      "size": 170185,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "chinese-1",
+   "file": "chinese-1.json",
+   "title": {
+    "en": "Chinese step by step 1 (A1)",
+    "ru": "Китайский шаг за шагом 1 (A1)",
+    "ko": "차근차근 중국어 1 (A1)"
+   },
+   "short": {
+    "en": "Chinese 1",
+    "ru": "Китайский 1",
+    "ko": "중국어 1"
+   },
+   "subtitle": {
+    "en": "From zero, with or without a textbook; the topics follow 发展汉语 初级综合 I (Developing Chinese)",
+    "ru": "С нуля, с учебником и без него; темы идут по 发展汉语 初级综合 I (Developing Chinese)",
+    "ko": "교재가 있어도 없어도 되는 입문 과정, 주제는 发展汉语 初级综合 I 순서"
+   },
+   "icon": "🇨🇳",
+   "lang": "zh-CN",
+   "series": {
+    "id": "chinese",
+    "title": {
+     "en": "Chinese step by step",
+     "ru": "Китайский шаг за шагом",
+     "ko": "차근차근 중국어"
+    },
+    "books": 1
+   },
+   "order": 1,
+   "level": "A1",
+   "units": 1,
+   "lessons": 7,
+   "size": 223432,
+   "rev": "9af8c0dd7497",
+   "core": "chinese-1.core.json",
+   "coreSize": 176468,
+   "langs": {
+    "en": {
+     "size": 11632,
+     "full": true
+    },
+    "ru": {
+     "size": 18710,
+     "full": true
+    },
+    "ko": {
+     "size": 13995,
      "full": true
     }
    }
