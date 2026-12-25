@@ -355,21 +355,21 @@
    "next": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 582350,
-   "rev": "9f14773f9f1b",
+   "size": 582577,
+   "rev": "ff11feca9854",
    "core": "snu-korean-1a.core.json",
-   "coreSize": 228059,
+   "coreSize": 228037,
    "langs": {
     "en": {
-     "size": 94390,
+     "size": 94547,
      "full": true
     },
     "ru": {
-     "size": 159177,
+     "size": 159287,
      "full": true
     },
     "ko": {
-     "size": 95417,
+     "size": 95404,
      "full": false
     }
    }
@@ -408,17 +408,17 @@
    "prev": "snu-korean-1a",
    "units": 8,
    "lessons": 48,
-   "size": 544832,
-   "rev": "5a2202c1a13f",
+   "size": 544841,
+   "rev": "6903ec42c5d6",
    "core": "snu-korean-1b.core.json",
    "coreSize": 215710,
    "langs": {
     "en": {
-     "size": 91789,
+     "size": 91799,
      "full": true
     },
     "ru": {
-     "size": 150888,
+     "size": 150887,
      "full": true
     },
     "ko": {
@@ -1095,21 +1095,21 @@
    "level": "A1",
    "units": 1,
    "lessons": 7,
-   "size": 223432,
-   "rev": "9af8c0dd7497",
+   "size": 233621,
+   "rev": "e8549996d8aa",
    "core": "chinese-1.core.json",
-   "coreSize": 176468,
+   "coreSize": 179934,
    "langs": {
     "en": {
-     "size": 11632,
+     "size": 13352,
      "full": true
     },
     "ru": {
-     "size": 18710,
+     "size": 21366,
      "full": true
     },
     "ko": {
-     "size": 13995,
+     "size": 15928,
      "full": true
     }
    }
