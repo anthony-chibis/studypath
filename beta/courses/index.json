@@ -1,0 +1,1080 @@
+{
+ "courses": [
+  {
+   "id": "english-a1",
+   "file": "english-a1.json",
+   "title": {
+    "en": "English step by step 1 (A1)",
+    "ru": "Английский шаг за шагом 1 (A1)",
+    "ko": "차근차근 영어 1 (A1)"
+   },
+   "short": {
+    "en": "English 1",
+    "ru": "Английский 1",
+    "ko": "영어 1"
+   },
+   "subtitle": {
+    "en": "English from the very beginning: dialogues, texts, listening, grammar and prepositions in every unit",
+    "ru": "Английский с самого начала: диалоги, тексты, аудирование, грамматика и предлоги в каждой главе",
+    "ko": "처음부터 시작하는 영어: 모든 단원에 대화, 글, 듣기, 문법, 전치사가 있어요"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 1,
+   "level": "A1",
+   "next": "english-a2",
+   "units": 10,
+   "lessons": 51,
+   "size": 1130729,
+   "rev": "6e1ae963b81f",
+   "core": "english-a1.core.json",
+   "coreSize": 418123,
+   "langs": {
+    "en": {
+     "size": 185815,
+     "full": true
+    },
+    "ru": {
+     "size": 275363,
+     "full": true
+    },
+    "ko": {
+     "size": 224506,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "english-a2",
+   "file": "english-a2.json",
+   "title": {
+    "en": "English step by step 2 (A2)",
+    "ru": "Английский шаг за шагом 2 (A2)",
+    "ko": "차근차근 영어 2 (A2)"
+   },
+   "short": {
+    "en": "English 2",
+    "ru": "Английский 2",
+    "ko": "영어 2"
+   },
+   "subtitle": {
+    "en": "English for everyday life: tenses, questions, stories and plans, with dialogues, texts and listening in every unit",
+    "ru": "Английский для повседневной жизни: времена, вопросы, рассказы и планы; диалоги, тексты и аудирование в каждой главе",
+    "ko": "일상생활을 위한 영어: 시제, 질문, 이야기와 계획. 모든 과에 대화, 글, 듣기가 있어요"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 2,
+   "level": "A2",
+   "next": "english-b1",
+   "prev": "english-a1",
+   "units": 10,
+   "lessons": 51,
+   "size": 1330071,
+   "rev": "8cb29ff95633",
+   "core": "english-a2.core.json",
+   "coreSize": 470143,
+   "langs": {
+    "en": {
+     "size": 217366,
+     "full": true
+    },
+    "ru": {
+     "size": 343673,
+     "full": true
+    },
+    "ko": {
+     "size": 270542,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "english-b1",
+   "file": "english-b1.json",
+   "title": {
+    "en": "English step by step 3 (B1)",
+    "ru": "Английский шаг за шагом 3 (B1)",
+    "ko": "차근차근 영어 3 (B1)"
+   },
+   "short": {
+    "en": "English 3",
+    "ru": "Английский 3",
+    "ko": "영어 3"
+   },
+   "subtitle": {
+    "en": "English for work, travel and stories: all the tenses, conditionals, the passive and reported speech, with texts and listening in every unit",
+    "ru": "Английский для работы, путешествий и рассказов: все времена, условные предложения, пассив и косвенная речь; тексты и аудирование в каждой главе",
+    "ko": "일, 여행, 이야기를 위한 영어: 모든 시제, 조건문, 수동태, 간접화법을 배우고, 단원마다 글과 듣기가 있어요"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 3,
+   "level": "B1",
+   "next": "english-b2",
+   "prev": "english-a2",
+   "units": 10,
+   "lessons": 51,
+   "size": 977305,
+   "rev": "808da332e4b4",
+   "core": "english-b1.core.json",
+   "coreSize": 315557,
+   "langs": {
+    "en": {
+     "size": 156145,
+     "full": true
+    },
+    "ru": {
+     "size": 266265,
+     "full": true
+    },
+    "ko": {
+     "size": 219061,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "english-b2",
+   "file": "english-b2.json",
+   "title": {
+    "en": "English step by step 4 (B2)",
+    "ru": "Английский шаг за шагом 4 (B2)",
+    "ko": "차근차근 영어 4 (B2)"
+   },
+   "short": {
+    "en": "English 4",
+    "ru": "Английский 4",
+    "ko": "영어 4"
+   },
+   "subtitle": {
+    "en": "Upper-intermediate English: precise grammar, natural collocations, discussions, essays and reports, with texts and listening in every unit",
+    "ru": "Английский выше среднего: точная грамматика, естественная сочетаемость, дискуссии, эссе и отчёты; тексты и аудирование в каждой главе",
+    "ko": "중상급 영어: 정확한 문법, 자연스러운 연어, 토론, 에세이와 보고서. 모든 단원에 글과 듣기가 있어요"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 4,
+   "level": "B2",
+   "next": "english-c1",
+   "prev": "english-b1",
+   "units": 10,
+   "lessons": 60,
+   "size": 1046070,
+   "rev": "638f85f71e81",
+   "core": "english-b2.core.json",
+   "coreSize": 336435,
+   "langs": {
+    "en": {
+     "size": 159114,
+     "full": true
+    },
+    "ru": {
+     "size": 294506,
+     "full": true
+    },
+    "ko": {
+     "size": 235848,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "english-c1",
+   "file": "english-c1.json",
+   "title": {
+    "en": "English step by step 5 (C1)",
+    "ru": "Английский шаг за шагом 5 (C1)",
+    "ko": "차근차근 영어 5 (C1)"
+   },
+   "short": {
+    "en": "English 5",
+    "ru": "Английский 5",
+    "ko": "영어 5"
+   },
+   "subtitle": {
+    "en": "Advanced English: style and register, complex sentences, academic and professional writing, idioms",
+    "ru": "Продвинутый английский: стиль и регистр, сложные предложения, академическое и деловое письмо, идиомы",
+    "ko": "고급 영어: 문체와 격식, 복잡한 문장, 학술적·업무용 글쓰기, 관용구"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 5,
+   "level": "C1",
+   "next": "english-c2",
+   "prev": "english-b2",
+   "units": 10,
+   "lessons": 60,
+   "size": 1077831,
+   "rev": "85f1782afe82",
+   "core": "english-c1.core.json",
+   "coreSize": 335387,
+   "langs": {
+    "en": {
+     "size": 164690,
+     "full": true
+    },
+    "ru": {
+     "size": 308977,
+     "full": true
+    },
+    "ko": {
+     "size": 248600,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "english-c2",
+   "file": "english-c2.json",
+   "title": {
+    "en": "English step by step 6 (C2)",
+    "ru": "Английский шаг за шагом 6 (C2)",
+    "ko": "차근차근 영어 6 (C2)"
+   },
+   "short": {
+    "en": "English 6",
+    "ru": "Английский 6",
+    "ko": "영어 6"
+   },
+   "subtitle": {
+    "en": "Proficiency: nuance, rhetoric, idiomatic and literary English, persuasion and precise writing",
+    "ru": "Владение в совершенстве: нюансы, риторика, идиоматичный и литературный английский, убеждение и точное письмо",
+    "ko": "숙달 단계: 뉘앙스, 수사법, 관용적·문학적 영어, 설득과 정밀한 글쓰기"
+   },
+   "icon": "🇬🇧",
+   "lang": "en-GB",
+   "series": {
+    "id": "english",
+    "title": {
+     "en": "English step by step",
+     "ru": "Английский шаг за шагом",
+     "ko": "차근차근 영어"
+    },
+    "books": 6
+   },
+   "order": 6,
+   "level": "C2",
+   "prev": "english-c1",
+   "units": 10,
+   "lessons": 60,
+   "size": 1082250,
+   "rev": "b0d19abee123",
+   "core": "english-c2.core.json",
+   "coreSize": 335921,
+   "langs": {
+    "en": {
+     "size": 170417,
+     "full": true
+    },
+    "ru": {
+     "size": 306896,
+     "full": true
+    },
+    "ko": {
+     "size": 249134,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "snu-korean-1a",
+   "file": "snu-korean-1a.json",
+   "title": {
+    "en": "SNU Korean 1A",
+    "ru": "SNU Korean 1A",
+    "ko": "SNU 한국어 1A"
+   },
+   "short": {
+    "en": "Korean 1A",
+    "ru": "Корейский 1A",
+    "ko": "한국어 1A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 1A: Hangeul + units 1–8",
+    "ru": "Дополнение к учебнику 서울대 한국어 1A: хангыль + главы 1–8",
+    "ko": "서울대 한국어 1A와 함께 공부하는 코스: 한글 + 1–8과"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 1,
+   "level": "A1",
+   "next": "snu-korean-1b",
+   "units": 9,
+   "lessons": 54,
+   "size": 562465,
+   "rev": "2a5964300a68",
+   "core": "snu-korean-1a.core.json",
+   "coreSize": 223647,
+   "langs": {
+    "en": {
+     "size": 88343,
+     "full": true
+    },
+    "ru": {
+     "size": 149752,
+     "full": true
+    },
+    "ko": {
+     "size": 94526,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-1b",
+   "file": "snu-korean-1b.json",
+   "title": {
+    "en": "SNU Korean 1B",
+    "ru": "SNU Korean 1B",
+    "ko": "SNU 한국어 1B"
+   },
+   "short": {
+    "en": "Korean 1B",
+    "ru": "Корейский 1B",
+    "ko": "한국어 1B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 1B: units 9–16",
+    "ru": "Дополнение к учебнику 서울대 한국어 1B: главы 9–16",
+    "ko": "서울대 한국어 1B와 함께 공부하는 코스: 9–16과"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 2,
+   "level": "A1",
+   "next": "snu-korean-2a",
+   "prev": "snu-korean-1a",
+   "units": 8,
+   "lessons": 48,
+   "size": 524020,
+   "rev": "ec668c52fafc",
+   "core": "snu-korean-1b.core.json",
+   "coreSize": 210925,
+   "langs": {
+    "en": {
+     "size": 85616,
+     "full": true
+    },
+    "ru": {
+     "size": 141034,
+     "full": true
+    },
+    "ko": {
+     "size": 81893,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-2a",
+   "file": "snu-korean-2a.json",
+   "title": {
+    "en": "SNU Korean 2A",
+    "ru": "SNU Korean 2A",
+    "ko": "SNU 한국어 2A"
+   },
+   "short": {
+    "en": "Korean 2A",
+    "ru": "Корейский 2A",
+    "ko": "한국어 2A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 2A: units 1–9",
+    "ru": "Дополнение к учебнику 서울대 한국어 2A: главы 1–9",
+    "ko": "서울대 한국어 2A와 함께 공부하는 코스: 1–9과"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 3,
+   "level": "A2",
+   "next": "snu-korean-2b",
+   "prev": "snu-korean-1b",
+   "units": 9,
+   "lessons": 54,
+   "size": 611431,
+   "rev": "a9e1e2835533",
+   "core": "snu-korean-2a.core.json",
+   "coreSize": 243006,
+   "langs": {
+    "en": {
+     "size": 102010,
+     "full": true
+    },
+    "ru": {
+     "size": 166416,
+     "full": true
+    },
+    "ko": {
+     "size": 95227,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-2b",
+   "file": "snu-korean-2b.json",
+   "title": {
+    "en": "SNU Korean 2B",
+    "ru": "SNU Korean 2B",
+    "ko": "SNU 한국어 2B"
+   },
+   "short": {
+    "en": "Korean 2B",
+    "ru": "Корейский 2B",
+    "ko": "한국어 2B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 2B (Student's Book + Workbook): units 10–18",
+    "ru": "Дополнение к учебнику 서울대 한국어 2B (учебник + рабочая тетрадь): главы 10–18",
+    "ko": "서울대 한국어 2B(교재 + 워크북)와 함께 공부하는 코스: 10–18과"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 4,
+   "level": "A2",
+   "next": "snu-korean-3a",
+   "prev": "snu-korean-2a",
+   "units": 9,
+   "lessons": 54,
+   "size": 741812,
+   "rev": "a0c68e18f8a7",
+   "core": "snu-korean-2b.core.json",
+   "coreSize": 284276,
+   "langs": {
+    "en": {
+     "size": 130879,
+     "full": true
+    },
+    "ru": {
+     "size": 212790,
+     "full": true
+    },
+    "ko": {
+     "size": 108735,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-3a",
+   "file": "snu-korean-3a.json",
+   "title": {
+    "en": "SNU Korean 3A",
+    "ru": "SNU Korean 3A",
+    "ko": "SNU 한국어 3A"
+   },
+   "short": {
+    "en": "Korean 3A",
+    "ru": "Корейский 3A",
+    "ko": "한국어 3A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 3A (Student's Book + Workbook): units 1–9, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 3A (учебник + рабочая тетрадь): главы 1–9, объяснения есть и на корейском",
+    "ko": "서울대 한국어 3A(교재 + 워크북)와 함께 공부하는 코스: 1–9과, 한국어 설명도 있음"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 5,
+   "level": "B1",
+   "next": "snu-korean-3b",
+   "prev": "snu-korean-2b",
+   "units": 9,
+   "lessons": 55,
+   "size": 1355135,
+   "rev": "8a42505d791d",
+   "core": "snu-korean-3a.core.json",
+   "coreSize": 535161,
+   "langs": {
+    "en": {
+     "size": 246529,
+     "full": true
+    },
+    "ru": {
+     "size": 397225,
+     "full": true
+    },
+    "ko": {
+     "size": 167893,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-3b",
+   "file": "snu-korean-3b.json",
+   "title": {
+    "en": "SNU Korean 3B",
+    "ru": "SNU Korean 3B",
+    "ko": "SNU 한국어 3B"
+   },
+   "short": {
+    "en": "Korean 3B",
+    "ru": "Корейский 3B",
+    "ko": "한국어 3B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 3B (Student's Book + Workbook): units 10–18, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 3B (учебник + рабочая тетрадь): главы 10–18, объяснения есть и на корейском",
+    "ko": "서울대 한국어 3B(교재 + 워크북)와 함께 공부하는 코스: 10–18과, 한국어 설명도 있음"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 6,
+   "level": "B1",
+   "next": "snu-korean-4a",
+   "prev": "snu-korean-3a",
+   "units": 9,
+   "lessons": 55,
+   "size": 1397674,
+   "rev": "3862692369bc",
+   "core": "snu-korean-3b.core.json",
+   "coreSize": 565110,
+   "langs": {
+    "en": {
+     "size": 258685,
+     "full": true
+    },
+    "ru": {
+     "size": 405025,
+     "full": true
+    },
+    "ko": {
+     "size": 162417,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-4a",
+   "file": "snu-korean-4a.json",
+   "title": {
+    "en": "SNU Korean 4A",
+    "ru": "SNU Korean 4A",
+    "ko": "SNU 한국어 4A"
+   },
+   "short": {
+    "en": "Korean 4A",
+    "ru": "Корейский 4A",
+    "ko": "한국어 4A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 4A (Student's Book + Workbook): units 1–9, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 4A (учебник + рабочая тетрадь): главы 1–9, объяснения есть и на корейском",
+    "ko": "서울대 한국어 4A(학생책 + 워크북)와 함께 공부하는 코스: 1~9과, 한국어 설명도 있어요"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 7,
+   "level": "B2",
+   "next": "snu-korean-4b",
+   "prev": "snu-korean-3b",
+   "units": 9,
+   "lessons": 55,
+   "size": 1699809,
+   "rev": "a93104036365",
+   "core": "snu-korean-4a.core.json",
+   "coreSize": 687767,
+   "langs": {
+    "en": {
+     "size": 316092,
+     "full": true
+    },
+    "ru": {
+     "size": 502735,
+     "full": true
+    },
+    "ko": {
+     "size": 186398,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-4b",
+   "file": "snu-korean-4b.json",
+   "title": {
+    "en": "SNU Korean 4B",
+    "ru": "SNU Korean 4B",
+    "ko": "SNU 한국어 4B"
+   },
+   "short": {
+    "en": "Korean 4B",
+    "ru": "Корейский 4B",
+    "ko": "한국어 4B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 4B (Student's Book + Workbook): units 10–18, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 4B (учебник + рабочая тетрадь): главы 10–18, объяснения есть и на корейском",
+    "ko": "서울대 한국어 4B(학생책 + 워크북)와 함께 공부하는 코스: 10~18과, 한국어 설명도 있어요"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 8,
+   "level": "B2",
+   "next": "snu-korean-5a",
+   "prev": "snu-korean-4a",
+   "units": 9,
+   "lessons": 55,
+   "size": 1786313,
+   "rev": "0d04b1e04e6f",
+   "core": "snu-korean-4b.core.json",
+   "coreSize": 723055,
+   "langs": {
+    "en": {
+     "size": 338298,
+     "full": true
+    },
+    "ru": {
+     "size": 535383,
+     "full": true
+    },
+    "ko": {
+     "size": 184485,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-5a",
+   "file": "snu-korean-5a.json",
+   "title": {
+    "en": "SNU Korean 5A",
+    "ru": "SNU Korean 5A",
+    "ko": "SNU 한국어 5A"
+   },
+   "short": {
+    "en": "Korean 5A",
+    "ru": "Корейский 5A",
+    "ko": "한국어 5A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 5A (Student's Book + Workbook): units 1–15, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 5A (учебник + рабочая тетрадь): главы 1–15, объяснения есть и на корейском",
+    "ko": "서울대 한국어 5A(학생책 + 워크북)와 함께 공부하는 과정: 1~15과, 한국어 설명 포함"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 9,
+   "level": "C1",
+   "next": "snu-korean-5b",
+   "prev": "snu-korean-4b",
+   "units": 15,
+   "lessons": 91,
+   "size": 2388640,
+   "rev": "87d3147c1f99",
+   "core": "snu-korean-5a.core.json",
+   "coreSize": 879741,
+   "langs": {
+    "en": {
+     "size": 392701,
+     "full": true
+    },
+    "ru": {
+     "size": 632291,
+     "full": true
+    },
+    "ko": {
+     "size": 448716,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-5b",
+   "file": "snu-korean-5b.json",
+   "title": {
+    "en": "SNU Korean 5B",
+    "ru": "SNU Korean 5B",
+    "ko": "SNU 한국어 5B"
+   },
+   "short": {
+    "en": "Korean 5B",
+    "ru": "Корейский 5B",
+    "ko": "한국어 5B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 5B (Student's Book + Workbook): units 1–17, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 5B (учебник + рабочая тетрадь): главы 1–17, объяснения есть и на корейском",
+    "ko": "서울대 한국어 5B(학생책 + 워크북)와 함께 공부하는 과정: 1~17과, 한국어 설명 포함"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 10,
+   "level": "C1",
+   "next": "snu-korean-6a",
+   "prev": "snu-korean-5a",
+   "units": 17,
+   "lessons": 103,
+   "size": 2833664,
+   "rev": "9277aa45b0b0",
+   "core": "snu-korean-5b.core.json",
+   "coreSize": 953450,
+   "langs": {
+    "en": {
+     "size": 467221,
+     "full": true
+    },
+    "ru": {
+     "size": 753492,
+     "full": true
+    },
+    "ko": {
+     "size": 609732,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-6a",
+   "file": "snu-korean-6a.json",
+   "title": {
+    "en": "SNU Korean 6A",
+    "ru": "SNU Korean 6A",
+    "ko": "SNU 한국어 6A"
+   },
+   "short": {
+    "en": "Korean 6A",
+    "ru": "Корейский 6A",
+    "ko": "한국어 6A"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 6A (Student's Book + Workbook): units 1–14, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 6A (учебник + рабочая тетрадь): главы 1–14, объяснения есть и на корейском",
+    "ko": "서울대 한국어 6A(학생책 + 워크북)와 함께 공부하는 코스: 1~14과, 한국어 설명 포함"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 11,
+   "level": "C2",
+   "next": "snu-korean-6b",
+   "prev": "snu-korean-5b",
+   "units": 14,
+   "lessons": 85,
+   "size": 2436367,
+   "rev": "89f87b3bbf2e",
+   "core": "snu-korean-6a.core.json",
+   "coreSize": 796452,
+   "langs": {
+    "en": {
+     "size": 408667,
+     "full": true
+    },
+    "ru": {
+     "size": 676403,
+     "full": true
+    },
+    "ko": {
+     "size": 511412,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "snu-korean-6b",
+   "file": "snu-korean-6b.json",
+   "title": {
+    "en": "SNU Korean 6B",
+    "ru": "SNU Korean 6B",
+    "ko": "SNU 한국어 6B"
+   },
+   "short": {
+    "en": "Korean 6B",
+    "ru": "Корейский 6B",
+    "ko": "한국어 6B"
+   },
+   "subtitle": {
+    "en": "Companion to 서울대 한국어 6B (Student's Book + Workbook): units 1–16, with explanations in Korean too",
+    "ru": "Дополнение к учебнику 서울대 한국어 6B (учебник + рабочая тетрадь): главы 1–16, объяснения есть и на корейском",
+    "ko": "서울대 한국어 6B(학생책 + 워크북)와 함께 공부하는 코스: 1~16과, 한국어 설명 포함"
+   },
+   "icon": "🇰🇷",
+   "lang": "ko-KR",
+   "series": {
+    "id": "snu-korean",
+    "title": {
+     "en": "SNU Korean (서울대 한국어)",
+     "ru": "SNU Korean (서울대 한국어)"
+    },
+    "books": 12
+   },
+   "order": 12,
+   "level": "C2",
+   "prev": "snu-korean-6a",
+   "units": 16,
+   "lessons": 97,
+   "size": 2757409,
+   "rev": "ac4f392211fd",
+   "core": "snu-korean-6b.core.json",
+   "coreSize": 908001,
+   "langs": {
+    "en": {
+     "size": 457734,
+     "full": true
+    },
+    "ru": {
+     "size": 747367,
+     "full": true
+    },
+    "ko": {
+     "size": 596266,
+     "full": false
+    }
+   }
+  },
+  {
+   "id": "dutch-a1",
+   "file": "dutch-a1.json",
+   "title": {
+    "en": "Dutch from scratch 1 (A1)",
+    "ru": "Нидерландский с нуля 1 (A1)",
+    "ko": "처음 배우는 네덜란드어 1 (A1)"
+   },
+   "short": {
+    "en": "Dutch 1",
+    "ru": "Нидерландский 1",
+    "ko": "네덜란드어 1"
+   },
+   "subtitle": {
+    "en": "Hybrid course after Teach Yourself Dutch and Colloquial Dutch: units 0–8",
+    "ru": "Гибридный курс по Teach Yourself Dutch и Colloquial Dutch: главы 0–8",
+    "ko": "Teach Yourself Dutch와 Colloquial Dutch를 바탕으로 한 통합 과정: 0~8과"
+   },
+   "icon": "🇳🇱",
+   "lang": "nl-NL",
+   "series": {
+    "id": "dutch",
+    "title": {
+     "en": "Dutch from scratch",
+     "ru": "Нидерландский с нуля",
+     "ko": "처음 배우는 네덜란드어"
+    },
+    "books": 2
+   },
+   "order": 1,
+   "level": "A1",
+   "next": "dutch-a2",
+   "units": 9,
+   "lessons": 46,
+   "size": 572509,
+   "rev": "5574485b846f",
+   "core": "dutch-a1.core.json",
+   "coreSize": 206289,
+   "langs": {
+    "en": {
+     "size": 91496,
+     "full": true
+    },
+    "ru": {
+     "size": 143122,
+     "full": true
+    },
+    "ko": {
+     "size": 114450,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "dutch-a2",
+   "file": "dutch-a2.json",
+   "title": {
+    "en": "Dutch from scratch 2 (A2)",
+    "ru": "Нидерландский с нуля 2 (A2)",
+    "ko": "처음 배우는 네덜란드어 2 (A2)"
+   },
+   "short": {
+    "en": "Dutch 2",
+    "ru": "Нидерландский 2",
+    "ko": "네덜란드어 2"
+   },
+   "subtitle": {
+    "en": "Hybrid course after Teach Yourself Dutch and Colloquial Dutch: units 9–17",
+    "ru": "Гибридный курс по Teach Yourself Dutch и Colloquial Dutch: главы 9–17",
+    "ko": "Teach Yourself Dutch와 Colloquial Dutch를 바탕으로 한 통합 과정: 9~17과"
+   },
+   "icon": "🇳🇱",
+   "lang": "nl-NL",
+   "series": {
+    "id": "dutch",
+    "title": {
+     "en": "Dutch from scratch",
+     "ru": "Нидерландский с нуля",
+     "ko": "처음 배우는 네덜란드어"
+    },
+    "books": 2
+   },
+   "order": 2,
+   "level": "A2",
+   "prev": "dutch-a1",
+   "units": 9,
+   "lessons": 47,
+   "size": 821150,
+   "rev": "a7499214774e",
+   "core": "dutch-a2.core.json",
+   "coreSize": 301885,
+   "langs": {
+    "en": {
+     "size": 127518,
+     "full": true
+    },
+    "ru": {
+     "size": 210067,
+     "full": true
+    },
+    "ko": {
+     "size": 160633,
+     "full": true
+    }
+   }
+  }
+ ],
+ "placement": [
+  {
+   "lang": "en-GB",
+   "file": "placement-en.json"
+  },
+  {
+   "lang": "ko-KR",
+   "file": "placement-ko.json"
+  },
+  {
+   "lang": "nl-NL",
+   "file": "placement-nl.json"
+  }
+ ]
+}

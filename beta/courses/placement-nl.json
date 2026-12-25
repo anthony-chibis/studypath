@@ -1,0 +1,206 @@
+{
+ "lang": "nl-NL",
+ "external": [
+  {
+   "name": {
+    "en": "EU Academy — Dutch placement test",
+    "ru": "EU Academy — тест уровня по нидерландскому",
+    "ko": "EU Academy — 네덜란드어 레벨 테스트"
+   },
+   "url": "https://academy.europa.eu/courses/dutch-placement-test"
+  },
+  {
+   "name": {
+    "en": "LingQ — free Dutch level test",
+    "ru": "LingQ — бесплатный тест по нидерландскому",
+    "ko": "LingQ — 무료 네덜란드어 레벨 테스트"
+   },
+   "url": "https://www.lingq.com/en/learn-dutch-online/Dutch-proficiency-test/"
+  }
+ ],
+ "levels": [
+  {
+   "name": "A1",
+   "books": [
+    "dutch-a1"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Ik ___ uit Rusland.",
+     "options": [
+      "kom",
+      "komt",
+      "komen",
+      "kwam"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Hoe ___ je? — Ik heet Anna.",
+     "options": [
+      "heet",
+      "heten",
+      "ben",
+      "heeft"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "___ huis is groot.",
+     "options": [
+      "Het",
+      "De",
+      "Een het",
+      "Den"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Ik heb twee ___.",
+     "options": [
+      "boeken",
+      "boek",
+      "boeks",
+      "boekes"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "ko": "무슨 뜻일까요?"
+     },
+     "text": "Dank je wel!",
+     "options": [
+      {
+       "en": "Thank you!",
+       "ru": "Спасибо!",
+       "ko": "고마워!"
+      },
+      {
+       "en": "Goodbye!",
+       "ru": "До свидания!",
+       "ko": "안녕히 가세요!"
+      },
+      {
+       "en": "Sorry!",
+       "ru": "Извините!",
+       "ko": "미안해요!"
+      },
+      {
+       "en": "Good morning!",
+       "ru": "Доброе утро!",
+       "ko": "좋은 아침이에요!"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "A2",
+   "books": [
+    "dutch-a2",
+    "dutch-a1"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Gisteren ___ ik naar Amsterdam gegaan.",
+     "options": [
+      "ben",
+      "heb",
+      "was",
+      "word"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Ik kom morgen niet, ___ ik ben ziek.",
+     "options": [
+      "want",
+      "omdat",
+      "dus",
+      "maar dat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Hoe laat sta je morgen ___?",
+     "options": [
+      "op",
+      "aan",
+      "uit",
+      "af"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Mijn broer is ___ dan ik.",
+     "options": [
+      "groter",
+      "grootst",
+      "groots",
+      "meer groot"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Ik denk dat hij morgen ___.",
+     "options": [
+      "komt",
+      "kom",
+      "komen",
+      "gekomen"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}
