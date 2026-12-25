@@ -34,21 +34,21 @@
    "next": "english-a2",
    "units": 10,
    "lessons": 51,
-   "size": 1130729,
-   "rev": "6e1ae963b81f",
+   "size": 1167101,
+   "rev": "c082016e98d4",
    "core": "english-a1.core.json",
-   "coreSize": 418123,
+   "coreSize": 422745,
    "langs": {
     "en": {
-     "size": 185815,
+     "size": 194405,
      "full": true
     },
     "ru": {
-     "size": 275363,
+     "size": 287760,
      "full": true
     },
     "ko": {
-     "size": 224506,
+     "size": 234209,
      "full": true
     }
    }
@@ -88,21 +88,21 @@
    "prev": "english-a1",
    "units": 10,
    "lessons": 51,
-   "size": 1330071,
-   "rev": "8cb29ff95633",
+   "size": 1365807,
+   "rev": "6c553ba475e9",
    "core": "english-a2.core.json",
-   "coreSize": 470143,
+   "coreSize": 473974,
    "langs": {
     "en": {
-     "size": 217366,
+     "size": 225181,
      "full": true
     },
     "ru": {
-     "size": 343673,
+     "size": 357036,
      "full": true
     },
     "ko": {
-     "size": 270542,
+     "size": 280349,
      "full": true
     }
    }
@@ -142,21 +142,21 @@
    "prev": "english-a2",
    "units": 10,
    "lessons": 51,
-   "size": 977305,
-   "rev": "808da332e4b4",
+   "size": 1092560,
+   "rev": "dfb7f926fcef",
    "core": "english-b1.core.json",
-   "coreSize": 315557,
+   "coreSize": 330174,
    "langs": {
     "en": {
-     "size": 156145,
+     "size": 181736,
      "full": true
     },
     "ru": {
-     "size": 266265,
+     "size": 307314,
      "full": true
     },
     "ko": {
-     "size": 219061,
+     "size": 250279,
      "full": true
     }
    }
@@ -196,21 +196,21 @@
    "prev": "english-b1",
    "units": 10,
    "lessons": 60,
-   "size": 1046070,
-   "rev": "638f85f71e81",
+   "size": 1183024,
+   "rev": "f008b4a2b586",
    "core": "english-b2.core.json",
-   "coreSize": 336435,
+   "coreSize": 352426,
    "langs": {
     "en": {
-     "size": 159114,
+     "size": 189745,
      "full": true
     },
     "ru": {
-     "size": 294506,
+     "size": 344996,
      "full": true
     },
     "ko": {
-     "size": 235848,
+     "size": 272635,
      "full": true
     }
    }
@@ -250,21 +250,21 @@
    "prev": "english-b2",
    "units": 10,
    "lessons": 60,
-   "size": 1077831,
-   "rev": "85f1782afe82",
+   "size": 1204775,
+   "rev": "3a7618eb1220",
    "core": "english-c1.core.json",
-   "coreSize": 335387,
+   "coreSize": 350622,
    "langs": {
     "en": {
-     "size": 164690,
+     "size": 193454,
      "full": true
     },
     "ru": {
-     "size": 308977,
+     "size": 354877,
      "full": true
     },
     "ko": {
-     "size": 248600,
+     "size": 282735,
      "full": true
     }
    }
@@ -303,21 +303,21 @@
    "prev": "english-c1",
    "units": 10,
    "lessons": 60,
-   "size": 1082250,
-   "rev": "b0d19abee123",
+   "size": 1206057,
+   "rev": "05178a01ef57",
    "core": "english-c2.core.json",
-   "coreSize": 335921,
+   "coreSize": 350588,
    "langs": {
     "en": {
-     "size": 170417,
+     "size": 198741,
      "full": true
     },
     "ru": {
-     "size": 306896,
+     "size": 351390,
      "full": true
     },
     "ko": {
-     "size": 249134,
+     "size": 282686,
      "full": true
     }
    }
@@ -355,21 +355,21 @@
    "next": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 562465,
-   "rev": "2a5964300a68",
+   "size": 581547,
+   "rev": "ad182f43606e",
    "core": "snu-korean-1a.core.json",
-   "coreSize": 223647,
+   "coreSize": 228022,
    "langs": {
     "en": {
-     "size": 88343,
+     "size": 94089,
      "full": true
     },
     "ru": {
-     "size": 149752,
+     "size": 158713,
      "full": true
     },
     "ko": {
-     "size": 94526,
+     "size": 95366,
      "full": false
     }
    }
@@ -408,21 +408,21 @@
    "prev": "snu-korean-1a",
    "units": 8,
    "lessons": 48,
-   "size": 524020,
-   "rev": "ec668c52fafc",
+   "size": 544832,
+   "rev": "5a2202c1a13f",
    "core": "snu-korean-1b.core.json",
-   "coreSize": 210925,
+   "coreSize": 215710,
    "langs": {
     "en": {
-     "size": 85616,
+     "size": 91789,
      "full": true
     },
     "ru": {
-     "size": 141034,
+     "size": 150888,
      "full": true
     },
     "ko": {
-     "size": 81893,
+     "size": 82808,
      "full": false
     }
    }
@@ -461,21 +461,21 @@
    "prev": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 611431,
-   "rev": "a9e1e2835533",
+   "size": 632344,
+   "rev": "deb1d7506df7",
    "core": "snu-korean-2a.core.json",
-   "coreSize": 243006,
+   "coreSize": 247801,
    "langs": {
     "en": {
-     "size": 102010,
+     "size": 108118,
      "full": true
     },
     "ru": {
-     "size": 166416,
+     "size": 176426,
      "full": true
     },
     "ko": {
-     "size": 95227,
+     "size": 96147,
      "full": false
     }
    }
@@ -514,21 +514,21 @@
    "prev": "snu-korean-2a",
    "units": 9,
    "lessons": 54,
-   "size": 741812,
-   "rev": "a0c68e18f8a7",
+   "size": 775775,
+   "rev": "202f8415ad34",
    "core": "snu-korean-2b.core.json",
-   "coreSize": 284276,
+   "coreSize": 291909,
    "langs": {
     "en": {
-     "size": 130879,
+     "size": 140982,
      "full": true
     },
     "ru": {
-     "size": 212790,
+     "size": 229017,
      "full": true
     },
     "ko": {
-     "size": 108735,
+     "size": 110180,
      "full": false
     }
    }
@@ -567,21 +567,21 @@
    "prev": "snu-korean-2b",
    "units": 9,
    "lessons": 55,
-   "size": 1355135,
-   "rev": "8a42505d791d",
+   "size": 1410444,
+   "rev": "05bcdcd0a2ac",
    "core": "snu-korean-3a.core.json",
-   "coreSize": 535161,
+   "coreSize": 545271,
    "langs": {
     "en": {
-     "size": 246529,
+     "size": 263264,
      "full": true
     },
     "ru": {
-     "size": 397225,
+     "size": 422393,
      "full": true
     },
     "ko": {
-     "size": 167893,
+     "size": 172584,
      "full": false
     }
    }
@@ -620,21 +620,21 @@
    "prev": "snu-korean-3a",
    "units": 9,
    "lessons": 55,
-   "size": 1397674,
-   "rev": "3862692369bc",
+   "size": 1453598,
+   "rev": "c775e1d47e2d",
    "core": "snu-korean-3b.core.json",
-   "coreSize": 565110,
+   "coreSize": 575366,
    "langs": {
     "en": {
-     "size": 258685,
+     "size": 275726,
      "full": true
     },
     "ru": {
-     "size": 405025,
+     "size": 430212,
      "full": true
     },
     "ko": {
-     "size": 162417,
+     "size": 167247,
      "full": false
     }
    }
@@ -673,21 +673,21 @@
    "prev": "snu-korean-3b",
    "units": 9,
    "lessons": 55,
-   "size": 1699809,
-   "rev": "a93104036365",
+   "size": 1748944,
+   "rev": "2db15b4c4a32",
    "core": "snu-korean-4a.core.json",
-   "coreSize": 687767,
+   "coreSize": 696049,
    "langs": {
     "en": {
-     "size": 316092,
+     "size": 331049,
      "full": true
     },
     "ru": {
-     "size": 502735,
+     "size": 525131,
      "full": true
     },
     "ko": {
-     "size": 186398,
+     "size": 190908,
      "full": false
     }
    }
@@ -726,21 +726,21 @@
    "prev": "snu-korean-4a",
    "units": 9,
    "lessons": 55,
-   "size": 1786313,
-   "rev": "0d04b1e04e6f",
+   "size": 1846657,
+   "rev": "4d0d42d24948",
    "core": "snu-korean-4b.core.json",
-   "coreSize": 723055,
+   "coreSize": 733372,
    "langs": {
     "en": {
-     "size": 338298,
+     "size": 356524,
      "full": true
     },
     "ru": {
-     "size": 535383,
+     "size": 563166,
      "full": true
     },
     "ko": {
-     "size": 184485,
+     "size": 189813,
      "full": false
     }
    }
@@ -779,21 +779,21 @@
    "prev": "snu-korean-4b",
    "units": 15,
    "lessons": 91,
-   "size": 2388640,
-   "rev": "87d3147c1f99",
+   "size": 2446007,
+   "rev": "fbbd1f70727e",
    "core": "snu-korean-5a.core.json",
-   "coreSize": 879741,
+   "coreSize": 889721,
    "langs": {
     "en": {
-     "size": 392701,
+     "size": 410181,
      "full": true
     },
     "ru": {
-     "size": 632291,
+     "size": 658877,
      "full": true
     },
     "ko": {
-     "size": 448716,
+     "size": 453625,
      "full": false
     }
    }
@@ -832,21 +832,21 @@
    "prev": "snu-korean-5a",
    "units": 17,
    "lessons": 103,
-   "size": 2833664,
-   "rev": "9277aa45b0b0",
+   "size": 2886575,
+   "rev": "7212f9cf24c4",
    "core": "snu-korean-5b.core.json",
-   "coreSize": 953450,
+   "coreSize": 962644,
    "langs": {
     "en": {
-     "size": 467221,
+     "size": 483374,
      "full": true
     },
     "ru": {
-     "size": 753492,
+     "size": 778207,
      "full": true
     },
     "ko": {
-     "size": 609732,
+     "size": 614081,
      "full": false
     }
    }
@@ -885,21 +885,21 @@
    "prev": "snu-korean-5b",
    "units": 14,
    "lessons": 85,
-   "size": 2436367,
-   "rev": "89f87b3bbf2e",
+   "size": 2484200,
+   "rev": "711dcd825989",
    "core": "snu-korean-6a.core.json",
-   "coreSize": 796452,
+   "coreSize": 804016,
    "langs": {
     "en": {
-     "size": 408667,
+     "size": 423516,
      "full": true
     },
     "ru": {
-     "size": 676403,
+     "size": 699488,
      "full": true
     },
     "ko": {
-     "size": 511412,
+     "size": 514983,
      "full": false
     }
    }
@@ -937,21 +937,21 @@
    "prev": "snu-korean-6a",
    "units": 16,
    "lessons": 97,
-   "size": 2757409,
-   "rev": "ac4f392211fd",
+   "size": 2814104,
+   "rev": "7a8586791048",
    "core": "snu-korean-6b.core.json",
-   "coreSize": 908001,
+   "coreSize": 917070,
    "langs": {
     "en": {
-     "size": 457734,
+     "size": 475235,
      "full": true
     },
     "ru": {
-     "size": 747367,
+     "size": 774727,
      "full": true
     },
     "ko": {
-     "size": 596266,
+     "size": 600499,
      "full": false
     }
    }
@@ -990,21 +990,21 @@
    "next": "dutch-a2",
    "units": 9,
    "lessons": 46,
-   "size": 572509,
-   "rev": "5574485b846f",
+   "size": 595583,
+   "rev": "9506884053be",
    "core": "dutch-a1.core.json",
-   "coreSize": 206289,
+   "coreSize": 209684,
    "langs": {
     "en": {
-     "size": 91496,
+     "size": 96629,
      "full": true
     },
     "ru": {
-     "size": 143122,
+     "size": 150985,
      "full": true
     },
     "ko": {
-     "size": 114450,
+     "size": 120423,
      "full": true
     }
    }
@@ -1043,21 +1043,21 @@
    "prev": "dutch-a1",
    "units": 9,
    "lessons": 47,
-   "size": 821150,
-   "rev": "a7499214774e",
+   "size": 858310,
+   "rev": "79d002148c75",
    "core": "dutch-a2.core.json",
-   "coreSize": 301885,
+   "coreSize": 306772,
    "langs": {
     "en": {
-     "size": 127518,
+     "size": 135784,
      "full": true
     },
     "ru": {
-     "size": 210067,
+     "size": 223462,
      "full": true
     },
     "ko": {
-     "size": 160633,
+     "size": 170185,
      "full": true
     }
    }
