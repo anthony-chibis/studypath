@@ -1,1 +1,1 @@
-window.STUDYPATH_VERSION='2.0.0-beta.10';
+window.STUDYPATH_VERSION='2.0.0-beta.11';

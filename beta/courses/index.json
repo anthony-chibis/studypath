@@ -355,17 +355,17 @@
    "next": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 582577,
-   "rev": "ff11feca9854",
+   "size": 582566,
+   "rev": "1438f512844f",
    "core": "snu-korean-1a.core.json",
    "coreSize": 228037,
    "langs": {
     "en": {
-     "size": 94547,
+     "size": 94539,
      "full": true
     },
     "ru": {
-     "size": 159287,
+     "size": 159284,
      "full": true
     },
     "ko": {
