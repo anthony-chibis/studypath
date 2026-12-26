@@ -1093,23 +1093,23 @@
    },
    "order": 1,
    "level": "A1",
-   "units": 1,
-   "lessons": 7,
-   "size": 233621,
-   "rev": "e8549996d8aa",
+   "units": 5,
+   "lessons": 35,
+   "size": 877706,
+   "rev": "b19a907f26bc",
    "core": "chinese-1.core.json",
-   "coreSize": 179934,
+   "coreSize": 591648,
    "langs": {
     "en": {
-     "size": 13352,
+     "size": 74004,
      "full": true
     },
     "ru": {
-     "size": 21366,
+     "size": 112302,
      "full": true
     },
     "ko": {
-     "size": 15928,
+     "size": 86610,
      "full": true
     }
    }
