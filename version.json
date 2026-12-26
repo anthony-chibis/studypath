@@ -1,0 +1,352 @@
+{
+ "version": "2.0.0-beta.11",
+ "shell": "2.0.0-beta.1",
+ "bundle": {
+  "url": "https://raw.githubusercontent.com/anthony-chibis/studypath/beta/app-2.0.0-beta.11.zip",
+  "size": 720204,
+  "checksum": "e246b962587e5845ffa69d1047c8389f819b925e89545c9878e9fb255cb4730d",
+  "signature": "Jz6ACWyb8wSQwQLzWHhpwrpEMsiOIKGSBpYcMegqgAtgzcNzgFyUOPmLrAwbVzKIvx+hsdS5/tXSM6SxgAbvq3qYTGsBXK+Ct/P5hDXpUssMec1m86I92WZdyhF5Qy+KQKpQByH+es82xE4TDXMhNy4qkknLKTyQt2orcH2f/5bH2v729g2l/MOgPsMOw1jzcx+Dt4LcW6Z3zXuhaP40GOGAuwQbuAWVM8g75S7Jl1k6bpvkkPmpSYzqZNU3AOm7jTPuntoDPkfjqNDwFeWRKvUyWin1NWA8x74gj8XnbMaq+12/HApSaThiYN3k0mQu5LsPp0hoXVObEtqaeh0tjA=="
+ },
+ "apk": "https://raw.githubusercontent.com/anthony-chibis/studypath/beta/StudyPath-beta.apk",
+ "log": [
+  {
+   "version": "2.0.0-beta.11",
+   "date": "2026-12-26",
+   "en": [
+    "New: a tour of the app. It shows step by step where to press; you can skip it, and take it again in Profile → Settings",
+    "Sentences from tiles: comma, full stop and question mark are always there, in every language. You don't have to use them",
+    "Korean: another right word order counts, and so do 와 / 과 and (이)랑 beside 하고 after a person",
+    "Fixed: the hint “Remove half of the wrong answers” could take away the right one in a sentence with a gap",
+    "Chinese: units 2–5",
+    "Dark theme: no more light text on a light background"
+   ],
+   "ru": [
+    "Новое: тур по приложению. Он шаг за шагом показывает, куда нажимать; его можно пропустить, а потом пройти ещё раз: Профиль → Настройки",
+    "Предложения из плиток: запятая, точка и вопросительный знак теперь есть всегда, во всех языках. Ставить их необязательно",
+    "Корейский: другой верный порядок слов засчитывается, а после человека вместо 하고 можно 와 / 과 и (이)랑",
+    "Исправлено: подсказка «Убрать половину неверных ответов» в заданиях с пропуском могла убрать верный",
+    "Китайский: юниты 2–5",
+    "Тёмная тема: больше нет светлых букв на светлом фоне"
+   ],
+   "ko": [
+    "새 기능: 앱 둘러보기. 어디를 누르면 되는지 차례대로 보여 줘요. 건너뛸 수 있고, 프로필 → 설정에서 다시 볼 수 있어요",
+    "조각으로 문장 만들기: 모든 언어에서 쉼표, 마침표, 물음표를 언제나 쓸 수 있어요. 꼭 넣지 않아도 돼요",
+    "한국어: 순서가 달라도 맞는 문장은 정답이에요. 사람 뒤에는 하고 대신 와/과, (이)랑도 돼요",
+    "수정: 빈칸 문제에서 ‘오답 절반 지우기’가 정답을 지우는 일이 있었어요",
+    "중국어: 2~5단원",
+    "어두운 테마: 밝은 바탕에 밝은 글씨가 나오던 문제를 고쳤어요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.10",
+   "date": "2026-12-26",
+   "en": [
+    "Updates: “Restart and update” takes the newest version at once, however many you missed; “Check now” is always there",
+    "New “Just looking” for one textbook (Settings → Lessons): mistakes cost no hearts and don’t go to the practice",
+    "Chinese: writing characters from the first lesson, simple ones first",
+    "Korean 1A: 이거, 그거 and 저거 explained by speaker and listener; no more telling a question from a statement by ear alone",
+    "Catalog: languages are folded, with the number of books"
+   ],
+   "ru": [
+    "Обновления: «Перезапустить и обновить» сразу берёт самую новую версию, сколько бы вы ни пропустили; кнопка «Проверить» есть всегда",
+    "Новое: «Просто смотрю» для одного учебника (Настройки → Уроки): ошибки не отнимают сердечки и не попадают в практику",
+    "Китайский: иероглифы пишут с первого урока, начиная с простых",
+    "Корейский 1A: 이거, 그거 и 저거 объяснены через говорящего и собеседника; больше не нужно на слух отличать вопрос от утверждения",
+    "Каталог: языки свёрнуты, видно число книг"
+   ],
+   "ko": [
+    "업데이트: 여러 버전을 놓쳤어도 ‘다시 시작하고 업데이트’를 누르면 바로 최신 버전이 돼요. ‘지금 확인’ 버튼도 항상 보여요",
+    "새 기능: 교재별 ‘둘러보기’(설정 → 레슨). 틀려도 하트가 줄지 않고 연습에도 들어가지 않아요",
+    "중국어: 첫 레슨부터 쉬운 한자를 써 봐요",
+    "한국어 1A: 이거, 그거, 저거를 말하는 사람과 듣는 사람 기준으로 설명해요. 소리만 듣고 질문인지 구별하는 문제는 없앴어요",
+    "교재 목록: 언어별로 접혀 있고 교재 수가 보여요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.9",
+   "date": "2026-12-26",
+   "en": [
+    "New: Chinese from zero. One trial unit for now: greetings, tones, similar sounds, numbers, first characters",
+    "Chinese courses: pinyin over the characters, tasks on tones, writing characters with a finger, typing with Latin letters; pinyin and writing can be turned off in Settings → Lessons",
+    "Korean: the end of a question like 학생이에요? is read higher, so that one hears it is a question",
+    "Korean 1A: why 안녕하세요 takes a question mark; 직업 is “occupation”"
+   ],
+   "ru": [
+    "Новое: китайский с нуля. Пока одна пробная глава: приветствия, тоны, похожие звуки, числа, первые иероглифы",
+    "Китайские курсы: пиньинь над иероглифами, задания на тоны, письмо иероглифов пальцем, ввод латинскими буквами; пиньинь и письмо отключаются в Настройки → Уроки",
+    "Корейский: конец вопроса вроде 학생이에요? читается выше, чтобы было слышно, что это вопрос",
+    "Корейский 1A: почему после 안녕하세요 ставят вопросительный знак; 직업 по-английски теперь occupation"
+   ],
+   "ko": [
+    "새 코스: 처음 배우는 중국어. 지금은 체험용 한 단원이에요: 인사, 성조, 비슷한 소리, 숫자, 첫 한자",
+    "중국어 코스: 한자 위의 병음, 성조 문제, 손가락으로 한자 쓰기, 알파벳으로 입력하기. 병음과 쓰기는 설정 → 레슨에서 끌 수 있어요",
+    "한국어: “학생이에요?” 같은 질문의 끝을 더 높게 읽어서 질문인지 잘 들려요",
+    "한국어 1A: 안녕하세요 뒤에 물음표를 쓰는 이유를 설명했어요. 직업의 영어 뜻을 occupation으로 바꿨어요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.8",
+   "date": "2026-12-26",
+   "en": [
+    "New tasks with several right answers, in languages and theory",
+    "Texts: many more questions; from B1 and 3A on also words to understand from the context",
+    "A gap shows the meaning of the word or the sentence, on every level, instead of the first letter; no commas on word tiles",
+    "AI: “Got it” closes the explanation, the send button is next to the field, and before a report you see what the developer will read",
+    "No hearts left after a level: the practice that brings them back is offered at once",
+    "“Due today”: words, or up to 10 tasks from old mistakes and earlier lessons",
+    "The envelope follows your finger and can be thrown into the bin; it comes back in Settings → Language and look",
+    "Built-in keyboard: new line and dash for longer answers",
+    "Cards: write the word and have the spelling checked, or tap the card as before",
+    "Grammar in short paragraphs; a pause between speakers; a quiet dot instead of the red number on Practice",
+    "AI: tells you in which unit and lesson something is explained"
+   ],
+   "ru": [
+    "Новые задания, где несколько верных ответов: в языках и в теории",
+    "Тексты: гораздо больше вопросов, а с B1 и 3A ещё и слова, которые нужно понять из контекста",
+    "У пропуска на всех уровнях показан смысл слова или предложения вместо первой буквы; на плитках больше нет запятых",
+    "ИИ: кнопка «Понятно» закрывает объяснение, кнопка отправки стоит рядом с полем, а перед отправкой видно, что прочитает разработчик",
+    "Сердечки кончились к концу уровня: сразу предлагается тренировка, которая их вернёт",
+    "«Повторить сегодня»: слова или до 10 заданий из старых ошибок и прошлых уроков",
+    "Конверт идёт за пальцем, и его можно бросить в корзину; вернуть: Настройки → Язык и вид",
+    "Встроенная клавиатура: новая строка и тире в длинных ответах",
+    "Карточки: можно написать слово и проверить написание или, как раньше, просто нажать на карточку",
+    "Грамматика короткими абзацами, пауза между репликами, спокойная точка вместо красной цифры на «Практике»",
+    "ИИ подсказывает, в какой главе и каком уроке что объясняется"
+   ],
+   "ko": [
+    "정답이 여러 개인 새로운 문제: 언어 코스와 이론 코스 모두",
+    "읽기: 질문이 훨씬 많아졌고, B1과 3A부터는 문맥으로 뜻을 짐작하는 단어도 나와요",
+    "모든 단계: 빈칸에 첫 글자 대신 단어나 문장의 뜻이 나와요. 단어 타일에는 쉼표가 없어요",
+    "AI: “알겠어요”로 설명을 닫고, 보내기 버튼은 입력란 옆에 있어요. 보내기 전에 개발자가 보게 될 내용을 확인할 수 있어요",
+    "단계가 끝났을 때 하트가 없으면 하트를 채우는 연습이 바로 나와요",
+    "“오늘 복습”: 단어, 또는 오래된 실수와 지난 레슨에서 고른 문제 10개까지",
+    "편지 버튼이 손가락을 따라 움직이고 휴지통에 버릴 수 있어요. 설정 → 언어와 화면에서 다시 켤 수 있어요",
+    "내장 키보드: 긴 답에서 줄 바꾸기와 줄표를 쓸 수 있어요",
+    "카드: 단어를 직접 써서 철자를 확인하거나, 전처럼 카드를 눌러 보세요",
+    "문법을 짧은 단락으로 나누고, 대화에서는 말하는 사람 사이에 쉬어요. 연습 탭의 빨간 숫자는 작은 점으로 바뀌었어요",
+    "AI가 어느 단원, 어느 레슨에 설명이 있는지 알려 줘요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.7",
+   "date": "2026-12-25",
+   "en": [
+    "AI: under an explanation you can ask your own question, or check whether you understood the rule right",
+    "AI: explains every difference from the right answer and says when it is no mistake; up to 100 explanations a day",
+    "Review: old mistakes with a gap now show a hint or the options"
+   ],
+   "ru": [
+    "ИИ: под объяснением можно задать свой вопрос или проверить, правильно ли вы поняли правило",
+    "ИИ: объясняет каждое отличие от правильного ответа и говорит, если это не ошибка; до 100 объяснений в день",
+    "Повторение: у старых ошибок с пропуском теперь есть подсказка или варианты ответа"
+   ],
+   "ko": [
+    "AI: 설명 아래에서 직접 질문하거나, 규칙을 제대로 이해했는지 확인할 수 있어요",
+    "AI: 정답과 다른 부분을 모두 설명하고, 틀린 것이 아니면 그렇다고 알려 줘요. 하루 최대 100번까지 설명해요",
+    "복습: 예전에 틀린 빈칸 문제에 이제 힌트나 보기가 나와요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.6",
+   "date": "2026-12-24",
+   "en": [
+    "Profile → Statistics: tasks, new lessons, word cards and minutes per day, your usual mistakes, lessons to repeat",
+    "“Explain more”: an AI explains a task or a grammar note in other words and gives advice on free answers; Settings → Lessons turns it off",
+    "Practice → Due today: words come back after 1, 3, 7, 16, 35 and 90 days",
+    "Account: a recovery code for a forgotten password; a new password signs out all other devices and makes a new code",
+    "After a mistake a short note says what kind it was",
+    "On a wide screen: menu on the left, lessons and words in two columns; Escape goes back, sentence tiles have keys",
+    "Answers can be listened to, words already placed can be dragged, and free answers have “I made a mistake”",
+    "Three stars: a gap shows the meaning, the first letter and the length of the word",
+    "English: British or American voice, notes on American English",
+    "Courses: missing topics, long texts and listening tasks, hundreds of better options"
+   ],
+   "ru": [
+    "Профиль → Статистика: задания, новые уроки, карточки и минуты по дням, частые ошибки, уроки на повторение",
+    "«Объяснить подробнее»: ИИ другими словами объясняет задание или правило и даёт совет по свободным ответам; выключается в Настройки → Уроки",
+    "Практика → Повторить сегодня: слова возвращаются через 1, 3, 7, 16, 35 и 90 дней",
+    "Аккаунт: код восстановления на случай забытого пароля; новый пароль отключает все другие устройства и создаёт новый код",
+    "После ошибки короткая заметка говорит, что это за ошибка",
+    "На широком экране: меню слева, уроки и слова в две колонки; Escape возвращает назад, у слов предложения есть клавиши",
+    "Ответы можно послушать, поставленные слова — перетащить, а в свободных ответах есть «У меня ошибка»",
+    "Три звезды: у пропуска показаны значение, первая буква и длина слова",
+    "Английский: британский или американский голос, заметки об американском варианте",
+    "Курсы: недостающие темы, длинные тексты и аудирование, сотни улучшенных вариантов ответа"
+   ],
+   "ko": [
+    "프로필 → 통계: 날짜별 문제, 새 레슨, 단어 카드, 시간과 자주 하는 실수, 다시 볼 레슨",
+    "“더 자세히 설명”: AI가 문제나 문법을 다른 말로 설명하고 자유 답변에 조언해요. 설정 → 레슨에서 끌 수 있어요",
+    "연습 → 오늘 복습: 단어가 1, 3, 7, 16, 35, 90일 뒤에 다시 나와요",
+    "계정: 비밀번호를 잊었을 때 쓰는 복구 코드. 비밀번호를 바꾸면 다른 기기는 모두 로그아웃되고 코드도 새로 만들어져요",
+    "틀린 뒤에 어떤 실수인지 짧게 알려 줘요",
+    "넓은 화면: 메뉴는 왼쪽, 레슨과 단어는 두 줄. Escape로 뒤로 가고 문장 조각도 키로 고를 수 있어요",
+    "답을 들을 수 있고, 놓은 단어를 끌어 옮길 수 있고, 자유 답변에 “틀린 데가 있어요”가 생겼어요",
+    "별 세 개: 빈칸에 단어의 뜻, 첫 글자나 길이를 보여 줘요",
+    "영어: 영국 또는 미국 발음 선택, 미국 영어 설명",
+    "강좌: 빠진 주제, 긴 글과 듣기, 더 나은 보기 수백 개"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.5",
+   "date": "2026-12-23",
+   "en": [
+    "On a computer: Enter checks and continues, 1–4 choose an answer, Ctrl+Space plays the audio, flash cards work with Space and the arrows",
+    "After a failed lesson: buttons to the grammar and the words",
+    "Pull a window down by the grey bar to close it",
+    "Pronunciation under the words in word lists and flash cards",
+    "All public courses in Korean too; hundreds of corrected tasks",
+    "Text in the grammar can be copied: hold a word on the phone, select with the mouse on a computer",
+    "Test versions: the ✉️ tab at the edge of every screen opens Feedback; you can move it",
+    "Reminders: a switch for days when you have already studied",
+    "Fixed: the wrong play button lit up when a word in a table was read; slow reading said “dash”"
+   ],
+   "ru": [
+    "На компьютере: Enter проверяет и ведёт дальше, 1–4 выбирают ответ, Ctrl+Пробел включает аудио, карточки листаются пробелом и стрелками",
+    "После незасчитанного урока: кнопки к грамматике и словам",
+    "Окно можно закрыть, потянув вниз за серую полоску",
+    "Произношение под словами в списках слов и на карточках",
+    "Все общедоступные курсы теперь и на корейском; исправлены сотни заданий",
+    "Текст в грамматике можно копировать: на телефоне подержите слово, на компьютере выделите мышью",
+    "В тестовых версиях: вкладка ✉️ у края любого экрана открывает «Обратную связь»; её можно передвинуть",
+    "Напоминания: переключатель для дней, когда вы уже занимались",
+    "Исправлено: при озвучке слова в таблице загоралась не та кнопка; в медленной озвучке читалось «тире»"
+   ],
+   "ko": [
+    "컴퓨터에서 Enter로 확인하고 계속하기, 1–4로 답 고르기, Ctrl+스페이스로 듣기, 스페이스와 화살표로 카드 넘기기",
+    "통과하지 못한 레슨 뒤에 문법과 단어로 가는 버튼",
+    "회색 막대를 아래로 당겨 창 닫기",
+    "단어 목록과 카드의 단어 아래에 발음 표시",
+    "모든 공개 강좌를 한국어로도 볼 수 있어요. 문제 수백 개도 고쳤어요",
+    "문법 글을 복사할 수 있어요. 휴대폰에서는 단어를 길게 누르고, 컴퓨터에서는 마우스로 선택하세요",
+    "테스트 버전: 모든 화면 가장자리의 ✉️ 탭으로 의견을 보낼 수 있고, 탭은 옮길 수 있어요",
+    "알림: 이미 공부한 날에도 받을지 고를 수 있어요",
+    "고침: 표의 단어를 들을 때 다른 버튼이 켜지던 문제, 느리게 읽을 때 줄표를 읽던 문제"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.4",
+   "date": "2026-12-22",
+   "en": [
+    "Messages to the author are kept until they have really arrived, and the app tries again by itself; Feedback shows how many are waiting",
+    "Opening the app removes old StudyPath reminders from the notifications",
+    "The journal, if you send it, also says whether a reminder arrived",
+    "Privacy: an AI helper may read messages and the journal together with the author, to find and fix mistakes"
+   ],
+   "ru": [
+    "Сообщения автору хранятся, пока действительно не дойдут, и приложение само повторяет отправку; в «Обратной связи» видно, сколько их ждёт",
+    "При открытии приложения старые напоминания StudyPath исчезают из уведомлений",
+    "Журнал, если вы его отправляете, сообщает и о том, дошло ли напоминание",
+    "Конфиденциальность: сообщения и журнал вместе с автором может читать ИИ-помощник, чтобы находить и исправлять ошибки"
+   ],
+   "ko": [
+    "만든 사람에게 쓴 메시지는 정말 도착할 때까지 저장되고 앱이 스스로 다시 보내요. 의견 보내기에서 기다리는 메시지 수를 볼 수 있어요",
+    "앱을 열면 오래된 StudyPath 알림이 알림창에서 사라져요",
+    "기록 보내기를 켰다면 알림이 도착했는지도 기록돼요",
+    "개인정보: 오류를 찾아 고치기 위해 AI 도우미가 만든 사람과 함께 메시지와 기록을 읽을 수 있어요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.3",
+   "date": "2026-12-22",
+   "en": [
+    "Updates: “Don’t install” if you do not want a version; a waiting version starts when you come back to the app after a minute",
+    "Settings → Sound and speech: test the microphone",
+    "Reminders: a button to be reminded in an hour",
+    "A private course deleted on this device no longer comes back by itself; “Restore” brings it back",
+    "Word tiles no longer show the same word twice, with and without a comma",
+    "The test version also works in the browser"
+   ],
+   "ru": [
+    "Обновления: «Не устанавливать», если версия не нужна; готовая версия включается, когда вы возвращаетесь в приложение через минуту",
+    "Настройки → Звук и речь: проверка микрофона",
+    "Напоминания: кнопка «Через час»",
+    "Удалённый на этом устройстве закрытый курс больше не возвращается сам; вернуть его можно кнопкой «Вернуть»",
+    "В заданиях с плитками одно и то же слово больше не показывается дважды, с запятой и без",
+    "Тестовая версия работает и в браузере"
+   ],
+   "ko": [
+    "업데이트: 원하지 않는 버전은 ‘설치하지 않기’. 준비된 버전은 1분 뒤 앱으로 돌아오면 시작해요",
+    "설정 → 소리와 말하기: 마이크 테스트",
+    "알림: 한 시간 뒤에 다시 알려 주는 버튼",
+    "이 기기에서 지운 비공개 코스가 저절로 돌아오지 않아요. ‘복원’으로 다시 가져와요",
+    "낱말 타일에 쉼표만 다른 같은 낱말이 두 번 나오지 않아요",
+    "테스트 버전을 브라우저에서도 쓸 수 있어요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.2",
+   "date": "2026-12-22",
+   "en": [
+    "The profile is short now; everything else is behind the new “Settings” button",
+    "Review: a mistake counts as fixed only when you know it at the first try",
+    "The Back button closes the open window",
+    "Easier to read, and better for keyboards and screen readers",
+    "Audio: tap the button again to stop it; “Skip” stops it too",
+    "Blanks no longer stretch too much",
+    "Flashcards: “Mistake on this card?”; messages written without internet are sent later by themselves"
+   ],
+   "ru": [
+    "Профиль теперь короткий, всё остальное — за новой кнопкой «Настройки»",
+    "Повторение: ошибка считается исправленной, только если вы ответили верно с первого раза",
+    "Кнопка «Назад» закрывает открытое окно",
+    "Текст легче читать; удобнее с клавиатурой и экранным диктором",
+    "Озвучка: нажмите кнопку ещё раз, чтобы остановить; «Пропустить» тоже останавливает",
+    "Пропуски больше не растягиваются слишком сильно",
+    "Карточки: «Ошибка на карточке?»; сообщения, написанные без интернета, отправятся позже сами"
+   ],
+   "ko": [
+    "프로필이 짧아졌어요. 나머지는 새 ‘설정’ 버튼 안에 있어요",
+    "복습: 첫 번째 시도에 맞혀야 실수를 고친 것으로 인정돼요",
+    "뒤로 버튼으로 열린 창을 닫을 수 있어요",
+    "글자가 더 잘 보이고 키보드와 화면 낭독기로 쓰기 편해졌어요",
+    "소리: 버튼을 다시 누르면 멈춰요. ‘건너뛰기’도 소리를 멈춰요",
+    "빈칸이 너무 넓게 늘어나지 않아요",
+    "낱말 카드에서도 오류를 알릴 수 있고, 인터넷 없이 쓴 메시지는 나중에 스스로 보내요"
+   ]
+  },
+  {
+   "version": "2.0.0-beta.1",
+   "date": "2026-12-22",
+   "en": [
+    "The app updates itself: no more installing by hand each time",
+    "Profile → Updates: your version, “Check now” and “Get test versions”",
+    "Your progress is safer: daily copies on the device, and it is put back if something goes wrong"
+   ],
+   "ru": [
+    "Приложение обновляется само: больше не нужно каждый раз устанавливать вручную",
+    "Профиль → Обновления: ваша версия, «Проверить» и «Получать тестовые версии»",
+    "Прогресс защищён лучше: копия каждый день на устройстве и восстановление, если что-то сломалось"
+   ],
+   "ko": [
+    "앱이 스스로 업데이트해요. 매번 직접 설치하지 않아도 돼요",
+    "프로필 → 업데이트: 현재 버전, ‘지금 확인’, ‘테스트 버전 받기’",
+    "진행 상황을 더 안전하게: 매일 기기에 사본을 저장하고, 문제가 생기면 복원해요"
+   ]
+  },
+  {
+   "version": "1.19.0",
+   "date": "2026-12-22",
+   "en": [
+    "“Test version” in Profile: try the next StudyPath early, on Android and on the website",
+    "If the first upload to an account was cut off, an empty device can no longer replace the progress in it",
+    "Messages written without internet are kept and sent by themselves later",
+    "“Skip” stops the audio",
+    "Word tiles no longer show the same word twice, with and without a comma"
+   ],
+   "ru": [
+    "«Тестовая версия» в профиле: попробуйте следующий StudyPath раньше, на Android и на сайте",
+    "Если первая отправка в аккаунт прервалась, пустое устройство больше не может заменить прогресс в нём",
+    "Сообщения, написанные без интернета, сохраняются и отправляются позже сами",
+    "«Пропустить» останавливает озвучку",
+    "В заданиях с плитками одно и то же слово больше не показывается дважды, с запятой и без"
+   ],
+   "ko": [
+    "프로필의 ‘테스트 버전’: 다음 StudyPath를 Android와 웹에서 먼저 써 보세요",
+    "첫 업로드가 중간에 끊겨도 빈 기기가 계정의 진행 상황을 바꾸지 않아요",
+    "인터넷 없이 쓴 메시지를 저장했다가 나중에 스스로 보내요",
+    "‘건너뛰기’가 소리를 멈춰요",
+    "낱말 타일에 쉼표만 다른 같은 낱말이 두 번 나오지 않아요"
+   ]
+  }
+ ]
+}
