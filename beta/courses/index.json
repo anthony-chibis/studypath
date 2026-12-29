@@ -32,23 +32,23 @@
    "order": 1,
    "level": "A1",
    "next": "english-a2",
-   "units": 10,
-   "lessons": 51,
-   "size": 1167101,
-   "rev": "c082016e98d4",
+   "units": 11,
+   "lessons": 58,
+   "size": 1274343,
+   "rev": "27efcb6416b4",
    "core": "english-a1.core.json",
-   "coreSize": 422745,
+   "coreSize": 454152,
    "langs": {
     "en": {
-     "size": 194405,
+     "size": 214105,
      "full": true
     },
     "ru": {
-     "size": 287760,
+     "size": 318272,
      "full": true
     },
     "ko": {
-     "size": 234209,
+     "size": 257687,
      "full": true
     }
    }
@@ -86,23 +86,23 @@
    "level": "A2",
    "next": "english-b1",
    "prev": "english-a1",
-   "units": 10,
-   "lessons": 51,
-   "size": 1365807,
-   "rev": "6c553ba475e9",
+   "units": 11,
+   "lessons": 59,
+   "size": 1484926,
+   "rev": "f3581dfbc5e5",
    "core": "english-a2.core.json",
-   "coreSize": 473974,
+   "coreSize": 510386,
    "langs": {
     "en": {
-     "size": 225181,
+     "size": 247535,
      "full": true
     },
     "ru": {
-     "size": 357036,
+     "size": 389574,
      "full": true
     },
     "ko": {
-     "size": 280349,
+     "size": 305939,
      "full": true
     }
    }
@@ -140,23 +140,23 @@
    "level": "B1",
    "next": "english-b2",
    "prev": "english-a2",
-   "units": 10,
-   "lessons": 51,
-   "size": 1092560,
-   "rev": "dfb7f926fcef",
+   "units": 11,
+   "lessons": 60,
+   "size": 1231446,
+   "rev": "300c6c0ecedb",
    "core": "english-b1.core.json",
-   "coreSize": 330174,
+   "coreSize": 370894,
    "langs": {
     "en": {
-     "size": 181736,
+     "size": 208607,
      "full": true
     },
     "ru": {
-     "size": 307314,
+     "size": 345391,
      "full": true
     },
     "ko": {
-     "size": 250279,
+     "size": 280957,
      "full": true
     }
    }
@@ -194,23 +194,23 @@
    "level": "B2",
    "next": "english-c1",
    "prev": "english-b1",
-   "units": 10,
-   "lessons": 60,
-   "size": 1183024,
-   "rev": "f008b4a2b586",
+   "units": 11,
+   "lessons": 68,
+   "size": 1315536,
+   "rev": "cd66f2f72e15",
    "core": "english-b2.core.json",
-   "coreSize": 352426,
+   "coreSize": 390452,
    "langs": {
     "en": {
-     "size": 189745,
+     "size": 215906,
      "full": true
     },
     "ru": {
-     "size": 344996,
+     "size": 381751,
      "full": true
     },
     "ko": {
-     "size": 272635,
+     "size": 302015,
      "full": true
     }
    }
@@ -248,23 +248,23 @@
    "level": "C1",
    "next": "english-c2",
    "prev": "english-b2",
-   "units": 10,
-   "lessons": 60,
-   "size": 1204775,
-   "rev": "3a7618eb1220",
+   "units": 11,
+   "lessons": 68,
+   "size": 1332293,
+   "rev": "e6d44d738f5e",
    "core": "english-c1.core.json",
-   "coreSize": 350622,
+   "coreSize": 388226,
    "langs": {
     "en": {
-     "size": 193454,
+     "size": 218529,
      "full": true
     },
     "ru": {
-     "size": 354877,
+     "size": 389536,
      "full": true
     },
     "ko": {
-     "size": 282735,
+     "size": 310765,
      "full": true
     }
    }
@@ -301,23 +301,74 @@
    "order": 6,
    "level": "C2",
    "prev": "english-c1",
-   "units": 10,
-   "lessons": 60,
-   "size": 1206057,
-   "rev": "05178a01ef57",
+   "units": 11,
+   "lessons": 68,
+   "size": 1333606,
+   "rev": "4566f2c70ee4",
    "core": "english-c2.core.json",
-   "coreSize": 350588,
+   "coreSize": 386719,
    "langs": {
     "en": {
-     "size": 198741,
+     "size": 223821,
      "full": true
     },
     "ru": {
-     "size": 351390,
+     "size": 387013,
      "full": true
     },
     "ko": {
-     "size": 282686,
+     "size": 311376,
+     "full": true
+    }
+   }
+  },
+  {
+   "id": "academic-writing",
+   "file": "academic-writing.json",
+   "title": {
+    "en": "Academic Writing: From Sentence to Submission",
+    "ru": "Академическое письмо: от предложения до публикации",
+    "ko": "영어 논문 쓰기: 문장에서 투고까지"
+   },
+   "short": {
+    "en": "Academic Writing",
+    "ru": "Академическое письмо",
+    "ko": "영어 논문 쓰기"
+   },
+   "subtitle": {
+    "en": "Research papers in English: clear sentences, strong sections, honest claims, figures, talks and e-mails",
+    "ru": "Научные статьи на английском: ясные предложения, сильные разделы, честные выводы, графики, доклады и письма",
+    "ko": "영어 연구 논문: 명확한 문장, 탄탄한 구성, 정직한 주장, 그림, 발표와 이메일"
+   },
+   "icon": "✍️",
+   "lang": "en-US",
+   "series": {
+    "id": "study",
+    "title": {
+     "en": "For study and research",
+     "ru": "Для учёбы и науки",
+     "ko": "공부와 연구를 위한 강좌"
+    },
+    "books": 1
+   },
+   "order": 1,
+   "units": 12,
+   "lessons": 51,
+   "size": 621609,
+   "rev": "994049fb35f6",
+   "core": "academic-writing.core.json",
+   "coreSize": 195047,
+   "langs": {
+    "en": {
+     "size": 104024,
+     "full": true
+    },
+    "ru": {
+     "size": 177065,
+     "full": true
+    },
+    "ko": {
+     "size": 135701,
      "full": true
     }
    }
@@ -355,21 +406,21 @@
    "next": "snu-korean-1b",
    "units": 9,
    "lessons": 54,
-   "size": 584027,
-   "rev": "54d7b5628593",
+   "size": 593874,
+   "rev": "bc4a2702e49e",
    "core": "snu-korean-1a.core.json",
-   "coreSize": 228037,
+   "coreSize": 235018,
    "langs": {
     "en": {
-     "size": 95528,
+     "size": 96591,
      "full": true
     },
     "ru": {
-     "size": 159756,
+     "size": 161517,
      "full": true
     },
     "ko": {
-     "size": 95404,
+     "size": 95816,
      "full": false
     }
    }
@@ -937,10 +988,10 @@
    "prev": "snu-korean-6a",
    "units": 16,
    "lessons": 97,
-   "size": 2823547,
-   "rev": "e361845e4c76",
+   "size": 2823553,
+   "rev": "dfd46dbeae31",
    "core": "snu-korean-6b.core.json",
-   "coreSize": 917070,
+   "coreSize": 917076,
    "langs": {
     "en": {
      "size": 477916,
@@ -990,21 +1041,21 @@
    "next": "dutch-a2",
    "units": 9,
    "lessons": 46,
-   "size": 595583,
-   "rev": "9506884053be",
+   "size": 602351,
+   "rev": "5cf4f8398730",
    "core": "dutch-a1.core.json",
-   "coreSize": 209684,
+   "coreSize": 211449,
    "langs": {
     "en": {
-     "size": 96629,
+     "size": 97938,
      "full": true
     },
     "ru": {
-     "size": 150985,
+     "size": 152952,
      "full": true
     },
     "ko": {
-     "size": 120423,
+     "size": 121835,
      "full": true
     }
    }
@@ -1043,21 +1094,21 @@
    "prev": "dutch-a1",
    "units": 9,
    "lessons": 47,
-   "size": 858310,
-   "rev": "79d002148c75",
+   "size": 869793,
+   "rev": "b62ad28090e0",
    "core": "dutch-a2.core.json",
-   "coreSize": 306772,
+   "coreSize": 309856,
    "langs": {
     "en": {
-     "size": 135784,
+     "size": 137897,
      "full": true
     },
     "ru": {
-     "size": 223462,
+     "size": 226895,
      "full": true
     },
     "ko": {
-     "size": 170185,
+     "size": 172533,
      "full": true
     }
    }
