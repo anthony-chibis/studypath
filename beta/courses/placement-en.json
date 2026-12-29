@@ -1,0 +1,611 @@
+{
+ "lang": "en-GB",
+ "external": [
+  {
+   "name": {
+    "en": "Cambridge English — Test your English",
+    "ru": "Cambridge English — тест уровня",
+    "ko": "Cambridge English — 영어 레벨 테스트"
+   },
+   "url": "https://www.cambridgeenglish.org/test-your-english/"
+  },
+  {
+   "name": {
+    "en": "EF SET — free English test (CEFR)",
+    "ru": "EF SET — бесплатный тест по английскому (CEFR)",
+    "ko": "EF SET — 무료 영어 시험 (CEFR)"
+   },
+   "url": "https://www.efset.org/"
+  }
+ ],
+ "levels": [
+  {
+   "name": "A1",
+   "books": [
+    "english-a1"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "She ___ a teacher.",
+     "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I ___ two brothers.",
+     "options": [
+      "have",
+      "has",
+      "am",
+      "having"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "___ is your name?",
+     "options": [
+      "What",
+      "Who",
+      "Where",
+      "When"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "They live ___ London.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "He ___ coffee every morning.",
+     "options": [
+      "drinks",
+      "drink",
+      "drinking",
+      "is drink"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "There ___ a cat under the table.",
+     "options": [
+      "is",
+      "are",
+      "be",
+      "am"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "A2",
+   "books": [
+    "english-a2"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I ___ to Busan last summer.",
+     "options": [
+      "went",
+      "go",
+      "have gone",
+      "was go"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "She is ___ than her sister.",
+     "options": [
+      "taller",
+      "more tall",
+      "tallest",
+      "the taller"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "We ___ dinner when the phone rang.",
+     "options": [
+      "were having",
+      "are having",
+      "have had",
+      "having"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Have you ever ___ sushi?",
+     "options": [
+      "eaten",
+      "ate",
+      "eat",
+      "eating"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "How ___ money do you need?",
+     "options": [
+      "much",
+      "many",
+      "lot",
+      "few"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "You ___ smoke here. It's not allowed.",
+     "options": [
+      "mustn't",
+      "needn't",
+      "don't have to",
+      "haven't"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "B1",
+   "books": [
+    "english-b1"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "If it rains tomorrow, we ___ at home.",
+     "options": [
+      "will stay",
+      "would stay",
+      "stayed",
+      "stays"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "This bridge ___ in 1890.",
+     "options": [
+      "was built",
+      "built",
+      "has built",
+      "is building"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I've lived here ___ 2019.",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "She asked me where I ___.",
+     "options": [
+      "lived",
+      "did live",
+      "do live",
+      "am live"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I'm not used to ___ up so early.",
+     "options": [
+      "getting",
+      "get",
+      "got",
+      "be getting"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "He's the man ___ car was stolen.",
+     "options": [
+      "whose",
+      "who",
+      "which",
+      "whom"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "B2",
+   "books": [
+    "english-b2"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "If I had known, I ___ you.",
+     "options": [
+      "would have told",
+      "would tell",
+      "will have told",
+      "had told"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "By the time we arrived, the film ___ for twenty minutes.",
+     "options": [
+      "had been running",
+      "has been running",
+      "is running",
+      "runs"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I'd rather you ___ smoke in here.",
+     "options": [
+      "didn't",
+      "don't",
+      "not",
+      "won't"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "She denied ___ the money.",
+     "options": [
+      "taking",
+      "to take",
+      "take",
+      "that take"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "You ___ have locked the door — I saw you do it.",
+     "options": [
+      "must",
+      "can't",
+      "needn't",
+      "shouldn't"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "It's high time we ___ home.",
+     "options": [
+      "went",
+      "go",
+      "will go",
+      "are going"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "C1",
+   "books": [
+    "english-c1"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Hardly ___ the house when it started to rain.",
+     "options": [
+      "had I left",
+      "I had left",
+      "I left",
+      "did I left"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "___ he been more careful, the accident wouldn't have happened.",
+     "options": [
+      "Had",
+      "If",
+      "Should",
+      "Were"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "The proposal was turned ___ because it was too expensive.",
+     "options": [
+      "down",
+      "off",
+      "out",
+      "over"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Not only ___ late, but he also forgot the tickets.",
+     "options": [
+      "was he",
+      "he was",
+      "he is",
+      "did he be"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "I wish I ___ so much last night — I feel terrible.",
+     "options": [
+      "hadn't eaten",
+      "didn't eat",
+      "wouldn't eat",
+      "haven't eaten"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "There's no point ___ about it now.",
+     "options": [
+      "worrying",
+      "to worry",
+      "worry",
+      "of worry"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "name": "C2",
+   "books": [
+    "english-c2"
+   ],
+   "q": [
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Little ___ that the decision would change everything.",
+     "options": [
+      "did they know",
+      "they knew",
+      "they did know",
+      "knew they"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "He was taken ___ by her sudden resignation.",
+     "options": [
+      "aback",
+      "back",
+      "about",
+      "abroad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "She has a ___ for languages — she speaks six.",
+     "options": [
+      "flair",
+      "flare",
+      "fare",
+      "flail"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "Were the plan ___ fail, we would need an alternative.",
+     "options": [
+      "to",
+      "for",
+      "that",
+      "so"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "His argument doesn't hold ___ under close scrutiny.",
+     "options": [
+      "water",
+      "ground",
+      "fire",
+      "air"
+     ],
+     "answer": 0
+    },
+    {
+     "q": {
+      "en": "Choose the word that fits the gap",
+      "ru": "Выберите вариант, который подходит в пропуск",
+      "ko": "빈칸에 알맞은 것을 고르세요"
+     },
+     "text": "___ the risks involved, the board approved the merger.",
+     "options": [
+      "Notwithstanding",
+      "Nevertheless",
+      "Albeit",
+      "Whereas"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

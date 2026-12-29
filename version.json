@@ -1,0 +1,246 @@
+{
+ "version": "1.19.0",
+ "build": "08a8f69456",
+ "notes": {
+  "en": "**What's new**\n- “Test version” in Profile: try the next StudyPath early, on Android and on the website\n- If the first upload to an account was cut off, an empty device can no longer replace the progress in it\n- Messages written without internet are kept and sent by themselves later\n- “Skip” stops the audio\n- Word tiles no longer show the same word twice, with and without a comma",
+  "ru": "**Что нового**\n- «Тестовая версия» в профиле: попробуйте следующий StudyPath раньше, на Android и на сайте\n- Если первая отправка в аккаунт прервалась, пустое устройство больше не может заменить прогресс в нём\n- Сообщения, написанные без интернета, сохраняются и отправляются позже сами\n- «Пропустить» останавливает озвучку\n- В заданиях с плитками одно и то же слово больше не показывается дважды, с запятой и без",
+  "ko": "**새로운 내용**\n- 프로필의 ‘테스트 버전’: 다음 StudyPath를 Android와 웹에서 먼저 써 보세요\n- 첫 업로드가 중간에 끊겨도 빈 기기가 계정의 진행 상황을 바꾸지 않아요\n- 인터넷 없이 쓴 메시지를 저장했다가 나중에 스스로 보내요\n- ‘건너뛰기’가 소리를 멈춰요\n- 낱말 타일에 쉼표만 다른 같은 낱말이 두 번 나오지 않아요"
+ },
+ "log": [
+  {
+   "version": "1.19.0",
+   "date": "2026-12-22",
+   "en": [
+    "“Test version” in Profile: try the next StudyPath early, on Android and on the website",
+    "If the first upload to an account was cut off, an empty device can no longer replace the progress in it",
+    "Messages written without internet are kept and sent by themselves later",
+    "“Skip” stops the audio",
+    "Word tiles no longer show the same word twice, with and without a comma"
+   ],
+   "ru": [
+    "«Тестовая версия» в профиле: попробуйте следующий StudyPath раньше, на Android и на сайте",
+    "Если первая отправка в аккаунт прервалась, пустое устройство больше не может заменить прогресс в нём",
+    "Сообщения, написанные без интернета, сохраняются и отправляются позже сами",
+    "«Пропустить» останавливает озвучку",
+    "В заданиях с плитками одно и то же слово больше не показывается дважды, с запятой и без"
+   ],
+   "ko": [
+    "프로필의 ‘테스트 버전’: 다음 StudyPath를 Android와 웹에서 먼저 써 보세요",
+    "첫 업로드가 중간에 끊겨도 빈 기기가 계정의 진행 상황을 바꾸지 않아요",
+    "인터넷 없이 쓴 메시지를 저장했다가 나중에 스스로 보내요",
+    "‘건너뛰기’가 소리를 멈춰요",
+    "낱말 타일에 쉼표만 다른 같은 낱말이 두 번 나오지 않아요"
+   ]
+  },
+  {
+   "version": "1.18.0",
+   "date": "2026-12-22",
+   "en": [
+    "“Skip” at the top right of every task: see the answer and go on, no heart lost",
+    "The app remembers where you were: after reading the theory and after a reload. In the browser it warns you before an unfinished lesson is lost, and several tabs no longer overwrite each other’s progress",
+    "A wrong ending or particle no longer passes as a typo; for free answers the app asks you to compare with the sample",
+    "Unit tests in theory courses use more different questions",
+    "Importing your own course: the file is checked, and you see what to fix. Import is also in the list of textbooks",
+    "The page behind an open window stays still"
+   ],
+   "ru": [
+    "«Пропустить» справа вверху в каждом задании: посмотреть ответ и идти дальше, сердечко не тратится",
+    "Приложение помнит, где вы были: после чтения теории и после обновления страницы. В браузере оно предупреждает, если незаконченный урок пропадёт, а несколько вкладок больше не перезаписывают прогресс друг друга",
+    "Неверное окончание или частица больше не засчитывается как опечатка; свободный ответ приложение предлагает сравнить с образцом",
+    "В контрольных по теоретическим курсам больше разных вопросов",
+    "Импорт своего курса: файл проверяется, и видно, что исправить. Импорт есть и в списке учебников",
+    "Страница под открытым окном больше не двигается"
+   ],
+   "ko": [
+    "모든 문제 오른쪽 위에 '건너뛰기'가 생겼어요: 정답을 보고 넘어가요. 하트는 줄지 않아요",
+    "이론을 읽거나 새로고침한 뒤에도 보던 자리로 돌아와요. 브라우저에서는 끝내지 않은 레슨이 사라지기 전에 알려 주고, 여러 탭이 서로의 진행 상황을 덮어쓰지 않아요",
+    "틀린 어미나 조사는 이제 오타로 봐주지 않아요. 자유 답은 예시 답과 비교해 보라고 해요",
+    "이론 코스의 단원 테스트에 더 다양한 문제가 나와요",
+    "내 코스 가져오기: 파일을 검사해서 고칠 곳을 알려 줘요. 교재 목록에서도 가져올 수 있어요",
+    "창이 열려 있을 때 뒤 화면이 움직이지 않아요"
+   ]
+  },
+  {
+   "version": "1.17.0",
+   "date": "2026-12-22",
+   "en": [
+    "After ⭐ — a “Go to ⭐⭐” button",
+    "Matching pairs: one wrong pair is “almost right” (yellow), two or more count as a mistake; pairs are now shown in the review of the lesson and always come up in practice",
+    "Word tiles no longer give away the first and the last word with a capital letter and a full stop",
+    "On a computer: Enter and ↑ ↓ move between blanks, Enter checks from the last one; Korean and Dutch answers can be typed on the computer’s keyboard",
+    "Explanations are always in the language of the app, also on a new device"
+   ],
+   "ru": [
+    "После ⭐ — кнопка «Перейти к ⭐⭐»",
+    "Пары: одна неверная пара — «почти верно» (жёлтый), две и больше — ошибка; пары теперь видны в разборе урока и всегда есть в практике",
+    "Плитки со словами больше не выдают первое и последнее слово большой буквой и точкой",
+    "На компьютере: Enter и ↑ ↓ переходят между полями, Enter в последнем поле проверяет; корейские и нидерландские ответы можно печатать на клавиатуре компьютера",
+    "Объяснения всегда на языке приложения, в том числе на новом устройстве"
+   ],
+   "ko": [
+    "⭐ 다음에 바로 '⭐⭐ 단계로 가기' 버튼이 나와요",
+    "짝 맞추기: 한 번 틀리면 '거의 정답'(노란색), 두 번 이상이면 오답이에요. 레슨 복습에 짝이 보이고 연습에 항상 나와요",
+    "단어 타일이 대문자와 마침표로 첫 단어와 마지막 단어를 알려 주지 않아요",
+    "컴퓨터: Enter와 ↑ ↓로 빈칸을 옮기고, 마지막 빈칸에서 Enter로 확인해요. 한국어·네덜란드어 답을 컴퓨터 키보드로 입력할 수 있어요",
+    "새 기기에서도 설명이 항상 앱 언어로 나와요"
+   ]
+  },
+  {
+   "version": "1.16.0",
+   "date": "2026-12-16",
+   "en": [
+    "Lessons: the ↶ button shows the tasks you have already answered, with the right answer and the explanation; after a lesson — “Review of the lesson”, mistakes first",
+    "“Put in order” tasks: a wrong order is shown as two lists with arrows — yours and the right one",
+    "Indices are written small and lowered: c_H now looks like c with a small H",
+    "Problems can have pictures (for example, strategy triangles in Lemke–Howson)",
+    "Technical journal: more accurate device and timing records"
+   ],
+   "ru": [
+    "Уроки: кнопка ↶ показывает уже отвеченные задания с правильным ответом и объяснением; после урока — «Разбор урока», сначала ошибки",
+    "«Расставьте по порядку»: неверный порядок показывается двумя списками со стрелками — ваш и правильный",
+    "Индексы пишутся маленькими и внизу: c_H теперь выглядит как c с маленькой H",
+    "В задачах появились рисунки (например, треугольники стратегий в Lemke–Howson)",
+    "Технический журнал: точнее записываются устройство и время загрузки"
+   ],
+   "ko": [
+    "레슨: ↶ 버튼으로 이미 푼 문제와 정답, 설명을 볼 수 있어요. 레슨이 끝나면 '레슨 복습'에서 틀린 문제부터 보여 줘요",
+    "'순서대로 놓기': 틀리면 내 순서와 정답 순서를 화살표 목록으로 보여 줘요",
+    "아래 첨자가 작고 낮게 표시돼요: c_H가 c와 작은 H로 보여요",
+    "문제에 그림이 들어갈 수 있어요 (예: Lemke–Howson의 전략 삼각형)",
+    "기술 기록: 기기와 로딩 시간이 더 정확하게 기록돼요"
+   ]
+  },
+  {
+   "version": "1.15.0",
+   "date": "2026-12-15",
+   "en": [
+    "Tests no longer ask the same question twice, and an abbreviation next to the blank no longer gives the answer away",
+    "Theory: more terms can be tapped, and tables show their header row",
+    "On a computer, Enter checks a short answer",
+    "Feedback is sent faster, and you can attach the journal of your last actions",
+    "Technical journal (Profile): helps find bugs; it is sent to the developer only if you agree",
+    "Android: reminders have the app's own icon"
+   ],
+   "ru": [
+    "В тестах больше нет одинаковых вопросов подряд, а сокращение рядом с пропуском не подсказывает ответ",
+    "Теория: нажимается больше терминов, у таблиц видна строка заголовков",
+    "На компьютере короткий ответ проверяется по Enter",
+    "Отзыв отправляется быстрее, к нему можно приложить журнал последних действий",
+    "Технический журнал (Профиль): помогает находить ошибки, разработчику отправляется только с вашего согласия",
+    "Android: у напоминаний свой значок приложения"
+   ],
+   "ko": [
+    "테스트에서 같은 문제가 반복되지 않고, 빈칸 옆 약어가 정답을 알려주지 않아요",
+    "이론: 더 많은 용어를 누를 수 있고 표 머리글이 보여요",
+    "컴퓨터에서는 Enter로 짧은 답을 확인해요",
+    "의견이 더 빨리 전송되고, 최근 동작 기록을 첨부할 수 있어요",
+    "기술 기록(프로필): 오류 찾기에 도움이 되며 동의할 때만 개발자에게 보내져요",
+    "Android: 알림에 앱 아이콘이 표시돼요"
+   ]
+  },
+  {
+   "version": "1.14.2",
+   "date": "2026-12-10",
+   "en": [
+    "Theory courses: level 3 no longer mentions homework"
+   ],
+   "ru": [
+    "Теоретические курсы: в описании уровня 3 больше нет упоминания домашних работ"
+   ],
+   "ko": [
+    "이론 코스: 레벨 3 설명에서 과제 언급을 뺐어요"
+   ]
+  },
+  {
+   "version": "1.14.1",
+   "date": "2026-12-10",
+   "en": [
+    "The coin icon now shows on computers (it was an empty square on Windows)"
+   ],
+   "ru": [
+    "Монетка теперь видна и на компьютере (в Windows был пустой квадратик)"
+   ],
+   "ko": [
+    "컴퓨터에서도 코인 아이콘이 보여요 (Windows에서 빈 네모로 보이던 문제)"
+   ]
+  },
+  {
+   "version": "1.14.0",
+   "date": "2026-12-10T09:50:00Z",
+   "en": [
+    "Signing out now clears the device: progress, settings and courses stay in the account and come back when you sign in again.",
+    "In theory courses, tap an underlined term to see its translation and meaning; theory text can now be selected and copied."
+   ],
+   "ru": [
+    "Выход из аккаунта теперь очищает устройство: прогресс, настройки и курсы остаются в аккаунте и возвращаются, когда вы снова входите.",
+    "В теоретических курсах можно нажать на подчёркнутый термин и увидеть перевод и пояснение; текст теории теперь можно выделять и копировать."
+   ],
+   "ko": [
+    "로그아웃하면 이제 기기가 초기화돼요. 진행 상황, 설정, 코스는 계정에 남아 있다가 다시 로그인하면 돌아와요.",
+    "이론 코스에서 밑줄 친 용어를 누르면 번역과 뜻이 보여요. 이론 텍스트도 이제 선택하고 복사할 수 있어요."
+   ]
+  },
+  {
+   "version": "1.13.0",
+   "date": "2026-12-10T09:20:00Z",
+   "en": [
+    "New: a whole-course review at the end of every course — a fresh mixed set each time. When the course is completed, it also appears at the top.",
+    "In theory courses, tap an underlined abbreviation to see what it stands for.",
+    "After a lesson the list opens where that lesson is; a failed unit test says how many mistakes there were; the theory can be peeked at during a unit test."
+   ],
+   "ru": [
+    "Новое: в конце каждого курса — повторение всего курса, каждый раз новый набор заданий. Когда курс пройден, это повторение появляется и наверху.",
+    "В теоретических курсах можно нажать на подчёркнутое сокращение и увидеть расшифровку.",
+    "После урока список открывается там, где этот урок; если контрольная не засчитана, видно, сколько было ошибок; во время контрольной можно подсмотреть теорию."
+   ],
+   "ko": [
+    "새 기능: 모든 코스 끝에 전체 코스 복습이 생겼어요 — 매번 새로운 문제 세트예요. 코스를 다 끝내면 맨 위에도 나타나요.",
+    "이론 코스에서 밑줄 친 약어를 누르면 뜻이 보여요.",
+    "레슨을 끝내면 그 레슨 위치로 돌아가요. 단원 평가에 실패하면 실수 개수를 알려 주고, 단원 평가 중에도 이론을 살짝 볼 수 있어요."
+   ]
+  },
+  {
+   "version": "1.12.0",
+   "date": "2026-12-10T08:30:00Z",
+   "en": [
+    "You can create an account on the first screen without choosing a textbook — handy if someone is going to share a course with you.",
+    "With hearts on, mistakes now cost hearts in every course, not only in language textbooks. You can turn hearts off in Profile."
+   ],
+   "ru": [
+    "Аккаунт можно создать прямо на первом экране, не выбирая учебник — удобно, если с вами собираются поделиться курсом.",
+    "Если сердечки включены, ошибки теперь отнимают их в любом курсе, а не только в языковых учебниках. Выключить сердечки можно в «Профиле»."
+   ],
+   "ko": [
+    "첫 화면에서 교재를 고르지 않고도 계정을 만들 수 있어요 — 누군가 코스를 공유해 줄 때 편리해요.",
+    "하트를 켜 두면 이제 언어 교재뿐 아니라 모든 코스에서 실수하면 하트가 줄어요. 하트는 프로필에서 끌 수 있어요."
+   ]
+  },
+  {
+   "version": "1.11.2",
+   "date": "2026-12-10T16:00:00Z",
+   "en": [
+    "Fixed: the app icon now shows in the browser tab."
+   ],
+   "ru": [
+    "Исправлено: во вкладке браузера теперь видна иконка приложения."
+   ],
+   "ko": [
+    "수정: 브라우저 탭에 앱 아이콘이 표시됩니다."
+   ]
+  },
+  {
+   "version": "1.11.1",
+   "date": "2026-12-10T07:00:00Z",
+   "en": [
+    "Fixed: private courses did not arrive on other devices, and the log-in form showed “null”."
+   ],
+   "ru": [
+    "Исправлено: личные курсы не приходили на другие устройства, а в форме входа было написано «null»."
+   ],
+   "ko": [
+    "수정: 개인 코스가 다른 기기에 오지 않던 문제와 로그인 화면의 “null” 표시."
+   ]
+  }
+ ],
+ "apk": "https://anthony-chibis.github.io/studypath/StudyPath.apk"
+}

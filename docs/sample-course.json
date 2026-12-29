@@ -1,0 +1,154 @@
+{
+ "kind": "course",
+ "id": "my-biology-101",
+ "subject": "theory",
+ "lang": "en-US",
+ "version": 1,
+ "title": "Biology 101",
+ "short": "Biology",
+ "subtitle": "Cells — exam preparation",
+ "icon": "🧬",
+ "units": [
+  {
+   "id": "cells",
+   "num": 1,
+   "kicker": "Unit 1",
+   "title": "Cells",
+   "short": "Cells",
+   "subtitle": "The basic unit of life",
+   "color": "#0e7490",
+   "vocab": [
+    {
+     "w": "organelle",
+     "tr": "a structure inside a cell with its own job"
+    },
+    {
+     "w": "ATP",
+     "tr": "the molecule cells use as energy currency"
+    }
+   ],
+   "passages": {},
+   "lessons": [
+    {
+     "id": "cells1",
+     "title": "Inside the cell",
+     "subtitle": "Organelles and their jobs",
+     "icon": "🔬",
+     "grammar": {
+      "title": "The cell in one page",
+      "points": [
+       {
+        "h": "Organelles",
+        "text": "**Nucleus** stores DNA. **Ribosomes** build proteins. **Mitochondria** make ATP."
+       },
+       {
+        "h": "Plant vs. animal",
+        "table": [
+         [
+          "",
+          "Plant",
+          "Animal"
+         ],
+         [
+          "Cell wall",
+          "yes",
+          "no"
+         ],
+         [
+          "Chloroplasts",
+          "yes",
+          "no"
+         ]
+        ],
+        "wrap": true
+       }
+      ],
+      "tip": "Learn the function of each organelle, not only its name."
+     },
+     "words": [],
+     "tasks": [
+      {
+       "maxLevel": 1,
+       "explain": "Mitochondria produce most of the cell’s ATP through cellular respiration, which is why they are called the powerhouse of the cell.",
+       "type": "choice",
+       "prompt": "What is the powerhouse of the cell?",
+       "options": [
+        "Mitochondrion",
+        "Nucleus",
+        "Ribosome",
+        "Golgi apparatus"
+       ],
+       "answer": 0
+      },
+      {
+       "maxLevel": 1,
+       "explain": "Nucleus — DNA; ribosome — protein synthesis; mitochondrion — ATP production.",
+       "type": "match",
+       "pairs": [
+        [
+         "Nucleus",
+         "stores DNA"
+        ],
+        [
+         "Ribosome",
+         "builds proteins"
+        ],
+        [
+         "Mitochondrion",
+         "makes ATP"
+        ]
+       ]
+      },
+      {
+       "minLevel": 2,
+       "maxLevel": 2,
+       "explain": "The cell membrane is a selectively permeable barrier around the cell.",
+       "hint": "2 words: C… M…",
+       "type": "fill",
+       "text": "The ___ controls what enters and leaves the cell.",
+       "answer": "cell membrane",
+       "alts": [
+        "membrane",
+        "plasma membrane"
+       ]
+      },
+      {
+       "minLevel": 2,
+       "maxLevel": 2,
+       "explain": "Three divisions in 60 minutes: 1 → 2 → 4 → 8.",
+       "type": "num",
+       "prompt": "A cell divides every 20 minutes. How many cells are there after 1 hour, starting from one?",
+       "fields": [
+        {
+         "answer": "8"
+        }
+       ]
+      },
+      {
+       "minLevel": 3,
+       "explain": "Plant cells are surrounded by a rigid cellulose wall; animal cells have only a membrane.",
+       "title": "True or False?",
+       "type": "choice",
+       "prompt": "Plant cells have a cell wall and animal cells do not.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "answer": 0,
+       "fixed": true
+      },
+      {
+       "minLevel": 3,
+       "explain": "A good answer mentions the endosymbiotic origin and the bacterial ancestor.",
+       "title": "Short answer",
+       "type": "write",
+       "prompt": "In one or two sentences, explain why mitochondria have their own DNA.",
+       "sample": "Mitochondria are thought to descend from free-living bacteria that were engulfed by an early cell. They kept a small part of their own genome, which is why they still have their own DNA.",
+       "minLen": 40
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
